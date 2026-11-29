@@ -592,6 +592,52 @@
           "blob_sha": "819c3637cf4333086b16eb99a2e5d622174ce5f8"
         }
       ]
+    },
+    {
+      "slug": "ali-vilab-anydoor",
+      "entity": "ali-vilab/AnyDoor",
+      "canonical_url": "https://diffusion.kymatalabs.com/p/ali-vilab-anydoor/",
+      "repository": "https://github.com/ali-vilab/AnyDoor",
+      "summary": "Publisher description of ali-vilab/AnyDoor: Official implementations for paper: Anydoor: zero-shot object-level image customization. The saved 2026-11-28 catalog classified it under Editing & Control.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Editing & Control work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-11-28T17:27:47.059918+00:00",
+      "reviewed_on": "2026-11-29",
+      "last_successful_source_commit": "b0a3ec0c3e47281ca2b83119151ee61b269c8174",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-11-29 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/ali-vilab/AnyDoor/blob/main/readme.md",
+          "title": "Publisher README",
+          "evidence_sha256": "e8c84355d366c3c43116f9ec67813c7bd5020b8bd1e776b91aea56a7b642b494",
+          "blob_sha": "5c5d20caf74ea349304aa385411b9ea24d0ef37b"
+        }
+      ],
+      "evidence_sha256": "e8c84355d366c3c43116f9ec67813c7bd5020b8bd1e776b91aea56a7b642b494"
+    },
+    {
+      "slug": "scraed-lanpaint",
+      "entity": "scraed/LanPaint",
+      "canonical_url": "https://diffusion.kymatalabs.com/p/scraed-lanpaint/",
+      "repository": "https://github.com/scraed/LanPaint",
+      "summary": "Publisher description of scraed/LanPaint: High quality training free inpaint for every stable diffusion model. Supports ComfyUI. The saved 2026-11-28 catalog classified it under ComfyUI & Nodes.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for ComfyUI & Nodes work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-11-28T17:27:47.059918+00:00",
+      "reviewed_on": "2026-11-29",
+      "last_successful_source_commit": "b0a3ec0c3e47281ca2b83119151ee61b269c8174",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-11-29 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/scraed/LanPaint/blob/master/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "93999c46b71da2ab0865993ee7bd1380311f06f8653c7076ccfbe5f2cfb2d98b",
+          "blob_sha": "20ad4e9eb957468e5878cc5355ee70fee520a0b7"
+        }
+      ],
+      "evidence_sha256": "93999c46b71da2ab0865993ee7bd1380311f06f8653c7076ccfbe5f2cfb2d98b"
     }
   ],
   "retirements": [],
