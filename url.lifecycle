@@ -638,6 +638,52 @@
         }
       ],
       "evidence_sha256": "93999c46b71da2ab0865993ee7bd1380311f06f8653c7076ccfbe5f2cfb2d98b"
+    },
+    {
+      "slug": "capsize-games-airunner",
+      "entity": "Capsize-Games/airunner",
+      "canonical_url": "https://diffusion.kymatalabs.com/p/capsize-games-airunner/",
+      "repository": "https://github.com/Capsize-Games/airunner",
+      "summary": "Publisher description of Capsize-Games/airunner: Offline inference engine for art, real-time voice conversations, LLM powered chatbots and automated workflows. The saved 2026-11-29 catalog classified it under Diffusion Frameworks.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Diffusion Frameworks work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-11-29T17:36:05.896308+00:00",
+      "reviewed_on": "2026-11-30",
+      "last_successful_source_commit": "55673ec508375f18c47eea25b8d57d9b9b9e518c",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-11-30 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/Capsize-Games/airunner/blob/master/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "3a70e9419ac0d705c259770eacf65140fe18a5df8fff8f9cd62e50ccf0212efa",
+          "blob_sha": "d452d1ed2c619294e911a56e4c4c0792a6da67d4"
+        }
+      ],
+      "evidence_sha256": "3a70e9419ac0d705c259770eacf65140fe18a5df8fff8f9cd62e50ccf0212efa"
+    },
+    {
+      "slug": "pku-yuangroup-magictime",
+      "entity": "PKU-YuanGroup/MagicTime",
+      "canonical_url": "https://diffusion.kymatalabs.com/p/pku-yuangroup-magictime/",
+      "repository": "https://github.com/PKU-YuanGroup/MagicTime",
+      "summary": "Publisher description of PKU-YuanGroup/MagicTime: [TPAMI 2025🔥] MagicTime: Time-lapse Video Generation Models as Metamorphic Simulators. The saved 2026-11-29 catalog classified it under Video Generation.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Video Generation work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-11-29T17:36:05.896308+00:00",
+      "reviewed_on": "2026-11-30",
+      "last_successful_source_commit": "55673ec508375f18c47eea25b8d57d9b9b9e518c",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-11-30 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/PKU-YuanGroup/MagicTime/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "eef66b6b8c945914e6d006f3ec97514297bf2dc346c2e761bcd829b3117c231f",
+          "blob_sha": "4a8a98782b6ebc0f3dc5b388899a959a49e16b90"
+        }
+      ],
+      "evidence_sha256": "eef66b6b8c945914e6d006f3ec97514297bf2dc346c2e761bcd829b3117c231f"
     }
   ],
   "retirements": [],
