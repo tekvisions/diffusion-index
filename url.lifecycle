@@ -684,6 +684,52 @@
         }
       ],
       "evidence_sha256": "eef66b6b8c945914e6d006f3ec97514297bf2dc346c2e761bcd829b3117c231f"
+    },
+    {
+      "slug": "fofr-cog-face-to-many",
+      "entity": "fofr/cog-face-to-many",
+      "canonical_url": "https://diffusion.kymatalabs.com/p/fofr-cog-face-to-many/",
+      "repository": "https://github.com/fofr/cog-face-to-many",
+      "summary": "Publisher description of fofr/cog-face-to-many: Turn any face into a video game character, pixel art, claymation, 3D or toy. The saved 2026-11-30 catalog classified it under ComfyUI & Nodes.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for ComfyUI & Nodes work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-11-30T22:17:01.761377+00:00",
+      "reviewed_on": "2026-12-02",
+      "last_successful_source_commit": "59f8604c587c9ee53baf0a5d879c158508285961",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-02 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/fofr/cog-face-to-many/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "73813f89efd83871a2c31aee3c5c2fba0d136b1e65778cd772e11e8b7475801d",
+          "blob_sha": "d3f614ecced79f290db817063fc02efa3b9cd099"
+        }
+      ],
+      "evidence_sha256": "73813f89efd83871a2c31aee3c5c2fba0d136b1e65778cd772e11e8b7475801d"
+    },
+    {
+      "slug": "lucidrains-video-diffusion-pytorch",
+      "entity": "lucidrains/video-diffusion-pytorch",
+      "canonical_url": "https://diffusion.kymatalabs.com/p/lucidrains-video-diffusion-pytorch/",
+      "repository": "https://github.com/lucidrains/video-diffusion-pytorch",
+      "summary": "Publisher description of lucidrains/video-diffusion-pytorch: Implementation of Video Diffusion Models, Jonathan Ho's new paper extending DDPMs to Video Generation - in Pytorch. The saved 2026-11-30 catalog classified it under Video Generation.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Video Generation work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-11-30T22:17:01.761377+00:00",
+      "reviewed_on": "2026-12-02",
+      "last_successful_source_commit": "59f8604c587c9ee53baf0a5d879c158508285961",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-02 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/lucidrains/video-diffusion-pytorch/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "96a1491a5e3a29b4b9151b317405170497590dc6c039fb5a1265a3bd5c739d76",
+          "blob_sha": "bec3b88ac7b3e205d7ac7ce98a402d87eb0e2377"
+        }
+      ],
+      "evidence_sha256": "96a1491a5e3a29b4b9151b317405170497590dc6c039fb5a1265a3bd5c739d76"
     }
   ],
   "retirements": [],
