@@ -730,6 +730,29 @@
         }
       ],
       "evidence_sha256": "96a1491a5e3a29b4b9151b317405170497590dc6c039fb5a1265a3bd5c739d76"
+    },
+    {
+      "slug": "bytedance-uno",
+      "entity": "bytedance/UNO",
+      "canonical_url": "https://diffusion.kymatalabs.com/p/bytedance-uno/",
+      "repository": "https://github.com/bytedance/UNO",
+      "summary": "Publisher description of bytedance/UNO: [ICCV 2025] 🔥🔥 UNO: A Universal Customization Method for Both Single and Multi-Subject Conditioning. The saved 2026-12-02 catalog classified it under Diffusion Frameworks.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Diffusion Frameworks work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-02T06:44:31.350853+00:00",
+      "reviewed_on": "2026-12-03",
+      "last_successful_source_commit": "aa7a5bba79a901e1aa0086fa2c76bfb63c2e6f78",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-03 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/bytedance/UNO/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "01acf0c1ae27a9ab97c650f023d5c052f9a1331051e97492701b4edd10372b55",
+          "blob_sha": "5acc36f25196df42a4bfc5e52692a20a6a3fedbc"
+        }
+      ],
+      "evidence_sha256": "01acf0c1ae27a9ab97c650f023d5c052f9a1331051e97492701b4edd10372b55"
     }
   ],
   "retirements": [],

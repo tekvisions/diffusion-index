@@ -2,8 +2,8 @@
 
 > The Diffusion Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-02T06:44:31.350853+00:00
-Current catalog records: 260
+Snapshot collected: 2026-12-03T11:10:31.886542+00:00
+Current catalog records: 259
 
 ## Sources and interpretation
 
@@ -32,16 +32,16 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [invoke-ai/InvokeAI](https://diffusion.kymatalabs.com/p/invoke-ai-invokeai/) — WebUIs & Apps
 - [alchaincyf/huashu-art-motion](https://diffusion.kymatalabs.com/p/alchaincyf-huashu-art-motion/) — Image Models
 - [nexu-io/openmotion](https://diffusion.kymatalabs.com/p/nexu-io-openmotion/) — Video Generation
-- [OpenMOSS/MOSS-Image](https://diffusion.kymatalabs.com/p/openmoss-moss-image/) — Training & Fine-tuning
 - [krillinai/OpenCreator](https://diffusion.kymatalabs.com/p/krillinai-opencreator/) — Video Generation
 - [vercel/satori](https://diffusion.kymatalabs.com/p/vercel-satori/) — Image Models
 - [FlashML-org/FreeVideo](https://diffusion.kymatalabs.com/p/flashml-org-freevideo/) — Video Generation
+- [OpenMOSS/MOSS-Image](https://diffusion.kymatalabs.com/p/openmoss-moss-image/) — Training & Fine-tuning
 - [latent-spaces/brag](https://diffusion.kymatalabs.com/p/latent-spaces-brag/) — Video Generation
-- [HKUDS/ViMax](https://diffusion.kymatalabs.com/p/hkuds-vimax/) — Video Generation
 - [Acly/krita-ai-diffusion](https://diffusion.kymatalabs.com/p/acly-krita-ai-diffusion/) — Editing & Control
-- [neuregex/freefield](https://diffusion.kymatalabs.com/p/neuregex-freefield/) — ComfyUI & Nodes
 - [kevinraymond/florilegium](https://diffusion.kymatalabs.com/p/kevinraymond-florilegium/) — Image Models
+- [HKUDS/ViMax](https://diffusion.kymatalabs.com/p/hkuds-vimax/) — Video Generation
 - [NVlabs/Sana](https://diffusion.kymatalabs.com/p/nvlabs-sana/) — Diffusion Frameworks
+- [neuregex/freefield](https://diffusion.kymatalabs.com/p/neuregex-freefield/) — ComfyUI & Nodes
 - [leejet/stable-diffusion.cpp](https://diffusion.kymatalabs.com/p/leejet-stable-diffusion-cpp/) — Diffusion Frameworks
 - [vllm-project/vllm-omni](https://diffusion.kymatalabs.com/p/vllm-project-vllm-omni/) — Video Generation
 - [Osmantic/ODS](https://diffusion.kymatalabs.com/p/osmantic-ods/) — ComfyUI & Nodes
@@ -49,6 +49,7 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [civitai/civitai](https://diffusion.kymatalabs.com/p/civitai-civitai/) — Training & Fine-tuning
 - [dramaclaw/dramaclaw](https://diffusion.kymatalabs.com/p/dramaclaw-dramaclaw/) — Video Generation
 - [ArcReel/ArcReel](https://diffusion.kymatalabs.com/p/arcreel-arcreel/) — Video Generation
+- [HeyChengC/vibe-knowledge-film](https://diffusion.kymatalabs.com/p/heychengc-vibe-knowledge-film/) — Video Generation
 - [LykosAI/StabilityMatrix](https://diffusion.kymatalabs.com/p/lykosai-stabilitymatrix/) — ComfyUI & Nodes
 - [Forget-C/Jellyfish](https://diffusion.kymatalabs.com/p/forget-c-jellyfish/) — Video Generation
 - [MochiDiffusion/MochiDiffusion](https://diffusion.kymatalabs.com/p/mochidiffusion-mochidiffusion/) — Image Models
@@ -57,11 +58,10 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [PurpleDoubleD/locally-uncensored](https://diffusion.kymatalabs.com/p/purpledoubled-locally-uncensored/) — Diffusion Frameworks
 - [mcmonkeyprojects/SwarmUI](https://diffusion.kymatalabs.com/p/mcmonkeyprojects-swarmui/) — ComfyUI & Nodes
 - [D3voz/openjutsu](https://diffusion.kymatalabs.com/p/d3voz-openjutsu/) — ComfyUI & Nodes
+- [KnpLabs/snappy](https://diffusion.kymatalabs.com/p/knplabs-snappy/) — Image Models
 - [Lightricks/LTX-Video](https://diffusion.kymatalabs.com/p/lightricks-ltx-video/) — Video Generation
 - [easydiffusion/easydiffusion](https://diffusion.kymatalabs.com/p/easydiffusion-easydiffusion/) — WebUIs & Apps
-- [KnpLabs/snappy](https://diffusion.kymatalabs.com/p/knplabs-snappy/) — Image Models
 - [thu-ml/SageAttention](https://diffusion.kymatalabs.com/p/thu-ml-sageattention/) — Video Generation
-- [ModelTC/LightX2V](https://diffusion.kymatalabs.com/p/modeltc-lightx2v/) — Diffusion Frameworks
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope
