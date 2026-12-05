@@ -753,6 +753,29 @@
         }
       ],
       "evidence_sha256": "01acf0c1ae27a9ab97c650f023d5c052f9a1331051e97492701b4edd10372b55"
+    },
+    {
+      "slug": "sudo-ai-3d-zero123plus",
+      "entity": "SUDO-AI-3D/zero123plus",
+      "canonical_url": "https://diffusion.kymatalabs.com/p/sudo-ai-3d-zero123plus/",
+      "repository": "https://github.com/SUDO-AI-3D/zero123plus",
+      "summary": "Publisher description of SUDO-AI-3D/zero123plus: Code repository for Zero123++: a Single Image to Consistent Multi-view Diffusion Base Model. The saved 2026-12-04 catalog classified it under Diffusion Frameworks.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Diffusion Frameworks work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-04T17:50:32.562469+00:00",
+      "reviewed_on": "2026-12-05",
+      "last_successful_source_commit": "732ceeba0b35315e67158f3d2ecbeb0e0c1e18dd",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-05 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/SUDO-AI-3D/zero123plus/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "92d336fe0a24bf33d27bdf86c52e9bbfb2e477233aebb526e76c24bb50c3076d",
+          "blob_sha": "cceed92617358eef3ad3c0e65502947716032154"
+        }
+      ],
+      "evidence_sha256": "92d336fe0a24bf33d27bdf86c52e9bbfb2e477233aebb526e76c24bb50c3076d"
     }
   ],
   "retirements": [],
