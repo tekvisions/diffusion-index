@@ -2,8 +2,8 @@
 
 > The Diffusion Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-07T22:41:23.289136+00:00
-Current catalog records: 257
+Snapshot collected: 2026-12-08T21:16:26.732047+00:00
+Current catalog records: 258
 
 ## Sources and interpretation
 
@@ -33,8 +33,8 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [alchaincyf/huashu-art-motion](https://diffusion.kymatalabs.com/p/alchaincyf-huashu-art-motion/) — Image Models
 - [nexu-io/openmotion](https://diffusion.kymatalabs.com/p/nexu-io-openmotion/) — Video Generation
 - [krillinai/OpenCreator](https://diffusion.kymatalabs.com/p/krillinai-opencreator/) — Video Generation
-- [FlashML-org/FreeVideo](https://diffusion.kymatalabs.com/p/flashml-org-freevideo/) — Video Generation
 - [vercel/satori](https://diffusion.kymatalabs.com/p/vercel-satori/) — Image Models
+- [FlashML-org/FreeVideo](https://diffusion.kymatalabs.com/p/flashml-org-freevideo/) — Video Generation
 - [HKUDS/ViMax](https://diffusion.kymatalabs.com/p/hkuds-vimax/) — Video Generation
 - [Acly/krita-ai-diffusion](https://diffusion.kymatalabs.com/p/acly-krita-ai-diffusion/) — Editing & Control
 - [OpenMOSS/MOSS-Image](https://diffusion.kymatalabs.com/p/openmoss-moss-image/) — Training & Fine-tuning
@@ -52,6 +52,7 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [neuregex/freefield](https://diffusion.kymatalabs.com/p/neuregex-freefield/) — ComfyUI & Nodes
 - [mylxsw/aidea](https://diffusion.kymatalabs.com/p/mylxsw-aidea/) — Image Models
 - [dramaclaw/dramaclaw](https://diffusion.kymatalabs.com/p/dramaclaw-dramaclaw/) — Video Generation
+- [swyxio/ai-notes](https://diffusion.kymatalabs.com/p/swyxio-ai-notes/) — Image Models
 - [HeyChengC/vibe-knowledge-film](https://diffusion.kymatalabs.com/p/heychengc-vibe-knowledge-film/) — Video Generation
 - [LykosAI/StabilityMatrix](https://diffusion.kymatalabs.com/p/lykosai-stabilitymatrix/) — ComfyUI & Nodes
 - [Forget-C/Jellyfish](https://diffusion.kymatalabs.com/p/forget-c-jellyfish/) — Video Generation
@@ -61,7 +62,6 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [mcmonkeyprojects/SwarmUI](https://diffusion.kymatalabs.com/p/mcmonkeyprojects-swarmui/) — ComfyUI & Nodes
 - [KnpLabs/snappy](https://diffusion.kymatalabs.com/p/knplabs-snappy/) — Image Models
 - [D3voz/openjutsu](https://diffusion.kymatalabs.com/p/d3voz-openjutsu/) — ComfyUI & Nodes
-- [Lightricks/LTX-Video](https://diffusion.kymatalabs.com/p/lightricks-ltx-video/) — Video Generation
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope
