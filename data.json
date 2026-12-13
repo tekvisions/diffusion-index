@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T02:19:47.965256+00:00",
- "count": 258,
+ "generated_at": "2026-12-13T01:01:59.665158+00:00",
+ "count": 257,
  "categories": [
   {
    "name": "Image Models",
@@ -8,7 +8,7 @@
   },
   {
    "name": "Video Generation",
-   "count": 64
+   "count": 63
   },
   {
    "name": "ComfyUI & Nodes",
@@ -43,12 +43,12 @@
    "url": "https://github.com/Comfy-Org/ComfyUI",
    "owner": "Comfy-Org",
    "owner_avatar": "https://avatars.githubusercontent.com/u/166579949?v=4",
-   "stars": 150937,
-   "forks": 18117,
-   "open_issues": 5816,
+   "stars": 151064,
+   "forks": 18142,
+   "open_issues": 5835,
    "language": "Python",
    "license": "GPL-3.0",
-   "pushed_at": "2026-12-11T22:25:21Z",
+   "pushed_at": "2026-12-13T00:49:48Z",
    "created_at": "2023-01-17T03:15:56Z",
    "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
    "topics": [
@@ -70,12 +70,12 @@
    "url": "https://github.com/heygen-com/hyperframes",
    "owner": "heygen-com",
    "owner_avatar": "https://avatars.githubusercontent.com/u/65394575?v=4",
-   "stars": 98775,
-   "forks": 9466,
-   "open_issues": 265,
+   "stars": 99364,
+   "forks": 9524,
+   "open_issues": 277,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-12T02:09:47Z",
+   "pushed_at": "2026-12-13T00:59:44Z",
    "created_at": "2026-03-10T01:51:06Z",
    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
    "topics": [
@@ -111,9 +111,9 @@
    "url": "https://github.com/JuneYaooo/rea-video",
    "owner": "JuneYaooo",
    "owner_avatar": "https://avatars.githubusercontent.com/u/60815510?v=4",
-   "stars": 18229,
-   "forks": 2610,
-   "open_issues": 7,
+   "stars": 18502,
+   "forks": 2647,
+   "open_issues": 10,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-11T07:29:04Z",
@@ -150,12 +150,12 @@
    "url": "https://github.com/unslothai/unsloth",
    "owner": "unslothai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/150920049?v=4",
-   "stars": 83439,
-   "forks": 8032,
-   "open_issues": 800,
+   "stars": 83667,
+   "forks": 7993,
+   "open_issues": 831,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-12T02:17:30Z",
+   "pushed_at": "2026-12-13T00:53:53Z",
    "created_at": "2023-11-29T16:50:09Z",
    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
    "topics": [
@@ -191,8 +191,8 @@
    "url": "https://github.com/Anil-matcha/Open-Generative-AI",
    "owner": "Anil-matcha",
    "owner_avatar": "https://avatars.githubusercontent.com/u/4326215?v=4",
-   "stars": 38618,
-   "forks": 7406,
+   "stars": 38715,
+   "forks": 7438,
    "open_issues": 34,
    "language": "JavaScript",
    "license": "MIT",
@@ -232,9 +232,9 @@
    "url": "https://github.com/huggingface/diffusers",
    "owner": "huggingface",
    "owner_avatar": "https://avatars.githubusercontent.com/u/25720743?v=4",
-   "stars": 35089,
-   "forks": 7561,
-   "open_issues": 1734,
+   "stars": 35096,
+   "forks": 7564,
+   "open_issues": 1736,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-11T02:46:39Z",
@@ -268,12 +268,12 @@
    "url": "https://github.com/hypit-ai/hypit",
    "owner": "hypit-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/274059971?v=4",
-   "stars": 33213,
-   "forks": 3922,
+   "stars": 33144,
+   "forks": 3928,
    "open_issues": 141,
    "language": "TypeScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-12T00:35:45Z",
+   "pushed_at": "2026-12-13T00:39:32Z",
    "created_at": "2026-07-29T18:49:19Z",
    "description": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
    "topics": [
@@ -309,12 +309,12 @@
    "url": "https://github.com/invoke-ai/InvokeAI",
    "owner": "invoke-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/113954515?v=4",
-   "stars": 29329,
+   "stars": 29338,
    "forks": 3165,
-   "open_issues": 344,
+   "open_issues": 328,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-12T02:16:45Z",
+   "pushed_at": "2026-12-12T23:53:34Z",
    "created_at": "2022-08-17T01:04:27Z",
    "description": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products.",
    "topics": [
@@ -343,8 +343,8 @@
    "url": "https://github.com/alchaincyf/huashu-art-motion",
    "owner": "alchaincyf",
    "owner_avatar": "https://avatars.githubusercontent.com/u/127714341?v=4",
-   "stars": 8592,
-   "forks": 834,
+   "stars": 8635,
+   "forks": 836,
    "open_issues": 2,
    "language": "JavaScript",
    "license": "MIT",
@@ -376,12 +376,12 @@
    "url": "https://github.com/nexu-io/openmotion",
    "owner": "nexu-io",
    "owner_avatar": "https://avatars.githubusercontent.com/u/263625318?v=4",
-   "stars": 19648,
-   "forks": 1967,
-   "open_issues": 158,
+   "stars": 19734,
+   "forks": 1979,
+   "open_issues": 161,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-12T00:44:16Z",
+   "pushed_at": "2026-12-13T00:48:19Z",
    "created_at": "2026-05-11T09:40:38Z",
    "description": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
    "topics": [
@@ -417,8 +417,8 @@
    "url": "https://github.com/krillinai/OpenCreator",
    "owner": "krillinai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/2386538?v=4",
-   "stars": 15047,
-   "forks": 1725,
+   "stars": 15061,
+   "forks": 1727,
    "open_issues": 51,
    "language": "TypeScript",
    "license": "Apache-2.0",
@@ -450,7 +450,7 @@
    "url": "https://github.com/vercel/satori",
    "owner": "vercel",
    "owner_avatar": "https://avatars.githubusercontent.com/u/14985020?v=4",
-   "stars": 14279,
+   "stars": 14283,
    "forks": 422,
    "open_issues": 174,
    "language": "TypeScript",
@@ -480,9 +480,9 @@
    "url": "https://github.com/HKUDS/ViMax",
    "owner": "HKUDS",
    "owner_avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
-   "stars": 13419,
+   "stars": 13428,
    "forks": 2034,
-   "open_issues": 55,
+   "open_issues": 56,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-12-11T10:21:11Z",
@@ -497,15 +497,39 @@
    "rank": 13
   },
   {
+   "name": "krita-ai-diffusion",
+   "full_name": "Acly/krita-ai-diffusion",
+   "slug": "acly-krita-ai-diffusion",
+   "url": "https://github.com/Acly/krita-ai-diffusion",
+   "owner": "Acly",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/6485914?v=4",
+   "stars": 11024,
+   "forks": 678,
+   "open_issues": 112,
+   "language": "Python",
+   "license": "GPL-3.0",
+   "pushed_at": "2026-12-12T12:21:19Z",
+   "created_at": "2023-09-01T22:52:13Z",
+   "description": "Streamlined interface for generating images with AI in Krita. Inpaint and outpaint with optional text prompt, no tweaking required.",
+   "topics": [
+    "generative-ai",
+    "krita-plugin",
+    "stable-diffusion"
+   ],
+   "category": "Editing & Control",
+   "momentum": 75,
+   "rank": 14
+  },
+  {
    "name": "FreeVideo",
    "full_name": "FlashML-org/FreeVideo",
    "slug": "flashml-org-freevideo",
    "url": "https://github.com/FlashML-org/FreeVideo",
    "owner": "FlashML-org",
    "owner_avatar": "https://avatars.githubusercontent.com/u/286493426?v=4",
-   "stars": 6236,
-   "forks": 888,
-   "open_issues": 1132,
+   "stars": 6268,
+   "forks": 896,
+   "open_issues": 1135,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-10T23:39:17Z",
@@ -519,30 +543,6 @@
    ],
    "category": "Video Generation",
    "momentum": 75,
-   "rank": 14
-  },
-  {
-   "name": "krita-ai-diffusion",
-   "full_name": "Acly/krita-ai-diffusion",
-   "slug": "acly-krita-ai-diffusion",
-   "url": "https://github.com/Acly/krita-ai-diffusion",
-   "owner": "Acly",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/6485914?v=4",
-   "stars": 11024,
-   "forks": 676,
-   "open_issues": 112,
-   "language": "Python",
-   "license": "GPL-3.0",
-   "pushed_at": "2026-12-10T01:15:47Z",
-   "created_at": "2023-09-01T22:52:13Z",
-   "description": "Streamlined interface for generating images with AI in Krita. Inpaint and outpaint with optional text prompt, no tweaking required.",
-   "topics": [
-    "generative-ai",
-    "krita-plugin",
-    "stable-diffusion"
-   ],
-   "category": "Editing & Control",
-   "momentum": 74,
    "rank": 15
   },
   {
@@ -552,9 +552,9 @@
    "url": "https://github.com/NVlabs/Sana",
    "owner": "NVlabs",
    "owner_avatar": "https://avatars.githubusercontent.com/u/2695301?v=4",
-   "stars": 10023,
-   "forks": 828,
-   "open_issues": 145,
+   "stars": 10027,
+   "forks": 830,
+   "open_issues": 146,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-11T03:05:46Z",
@@ -582,15 +582,45 @@
    "rank": 16
   },
   {
+   "name": "StabilityMatrix",
+   "full_name": "LykosAI/StabilityMatrix",
+   "slug": "lykosai-stabilitymatrix",
+   "url": "https://github.com/LykosAI/StabilityMatrix",
+   "owner": "LykosAI",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/136279213?v=4",
+   "stars": 9127,
+   "forks": 637,
+   "open_issues": 182,
+   "language": "C#",
+   "license": "AGPL-3.0",
+   "pushed_at": "2026-12-12T02:58:29Z",
+   "created_at": "2023-06-13T05:20:38Z",
+   "description": "Multi-Platform Package Manager for Stable Diffusion",
+   "topics": [
+    "ai",
+    "automatic1111",
+    "avalonia",
+    "comfyui",
+    "dotnet",
+    "python",
+    "sd-webui",
+    "stable-diffusion",
+    "text2image"
+   ],
+   "category": "ComfyUI & Nodes",
+   "momentum": 74,
+   "rank": 17
+  },
+  {
    "name": "MOSS-Image",
    "full_name": "OpenMOSS/MOSS-Image",
    "slug": "openmoss-moss-image",
    "url": "https://github.com/OpenMOSS/MOSS-Image",
    "owner": "OpenMOSS",
    "owner_avatar": "https://avatars.githubusercontent.com/u/156300419?v=4",
-   "stars": 3255,
+   "stars": 3260,
    "forks": 194,
-   "open_issues": 39,
+   "open_issues": 40,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-01T14:47:07Z",
@@ -605,7 +635,7 @@
    ],
    "category": "Training & Fine-tuning",
    "momentum": 74,
-   "rank": 17
+   "rank": 18
   },
   {
    "name": "freefield",
@@ -614,8 +644,8 @@
    "url": "https://github.com/neuregex/freefield",
    "owner": "neuregex",
    "owner_avatar": "https://avatars.githubusercontent.com/u/47640766?v=4",
-   "stars": 2111,
-   "forks": 417,
+   "stars": 2124,
+   "forks": 421,
    "open_issues": 12,
    "language": "Python",
    "license": "MIT",
@@ -635,7 +665,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 74,
-   "rank": 18
+   "rank": 19
   },
   {
    "name": "florilegium",
@@ -644,7 +674,7 @@
    "url": "https://github.com/kevinraymond/florilegium",
    "owner": "kevinraymond",
    "owner_avatar": "https://avatars.githubusercontent.com/u/19157136?v=4",
-   "stars": 1722,
+   "stars": 1725,
    "forks": 58,
    "open_issues": 0,
    "language": "TeX",
@@ -668,7 +698,7 @@
    ],
    "category": "Image Models",
    "momentum": 74,
-   "rank": 19
+   "rank": 20
   },
   {
    "name": "brag",
@@ -677,8 +707,8 @@
    "url": "https://github.com/latent-spaces/brag",
    "owner": "latent-spaces",
    "owner_avatar": "https://avatars.githubusercontent.com/u/292754346?v=4",
-   "stars": 24024,
-   "forks": 1871,
+   "stars": 24092,
+   "forks": 1880,
    "open_issues": 9,
    "language": "Python",
    "license": "MIT",
@@ -695,7 +725,38 @@
    ],
    "category": "Video Generation",
    "momentum": 73,
-   "rank": 20
+   "rank": 21
+  },
+  {
+   "name": "vllm-omni",
+   "full_name": "vllm-project/vllm-omni",
+   "slug": "vllm-project-vllm-omni",
+   "url": "https://github.com/vllm-project/vllm-omni",
+   "owner": "vllm-project",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/136984999?v=4",
+   "stars": 8333,
+   "forks": 2344,
+   "open_issues": 2249,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-13T00:53:22Z",
+   "created_at": "2025-09-11T00:34:43Z",
+   "description": "A framework for efficient model inference with omni-modality models",
+   "topics": [
+    "audio-generation",
+    "diffusion",
+    "image-generation",
+    "inference",
+    "model-serving",
+    "multimodal",
+    "pytorch",
+    "transformer",
+    "video-generation",
+    "world-model"
+   ],
+   "category": "Video Generation",
+   "momentum": 73,
+   "rank": 22
   },
   {
    "name": "stable-diffusion.cpp",
@@ -704,12 +765,12 @@
    "url": "https://github.com/leejet/stable-diffusion.cpp",
    "owner": "leejet",
    "owner_avatar": "https://avatars.githubusercontent.com/u/31925346?v=4",
-   "stars": 8306,
-   "forks": 1045,
-   "open_issues": 145,
+   "stars": 8314,
+   "forks": 1050,
+   "open_issues": 149,
    "language": "C++",
    "license": "MIT",
-   "pushed_at": "2026-12-11T20:23:08Z",
+   "pushed_at": "2026-12-12T18:53:57Z",
    "created_at": "2023-08-13T07:36:51Z",
    "description": "Diffusion model(SD,Flux,Wan,Qwen Image,Z-Image,Minimax H3,...) inference in pure C/C++",
    "topics": [
@@ -735,38 +796,7 @@
    ],
    "category": "Diffusion Frameworks",
    "momentum": 73,
-   "rank": 21
-  },
-  {
-   "name": "vllm-omni",
-   "full_name": "vllm-project/vllm-omni",
-   "slug": "vllm-project-vllm-omni",
-   "url": "https://github.com/vllm-project/vllm-omni",
-   "owner": "vllm-project",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/136984999?v=4",
-   "stars": 8303,
-   "forks": 2336,
-   "open_issues": 2220,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-12T02:11:15Z",
-   "created_at": "2025-09-11T00:34:43Z",
-   "description": "A framework for efficient model inference with omni-modality models",
-   "topics": [
-    "audio-generation",
-    "diffusion",
-    "image-generation",
-    "inference",
-    "model-serving",
-    "multimodal",
-    "pytorch",
-    "transformer",
-    "video-generation",
-    "world-model"
-   ],
-   "category": "Video Generation",
-   "momentum": 73,
-   "rank": 22
+   "rank": 23
   },
   {
    "name": "ODS",
@@ -775,8 +805,8 @@
    "url": "https://github.com/Osmantic/ODS",
    "owner": "Osmantic",
    "owner_avatar": "https://avatars.githubusercontent.com/u/262014141?v=4",
-   "stars": 8247,
-   "forks": 1171,
+   "stars": 8261,
+   "forks": 1173,
    "open_issues": 868,
    "language": "Python",
    "license": "Apache-2.0",
@@ -805,7 +835,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 73,
-   "rank": 23
+   "rank": 24
   },
   {
    "name": "locally-uncensored",
@@ -814,12 +844,12 @@
    "url": "https://github.com/PurpleDoubleD/locally-uncensored",
    "owner": "PurpleDoubleD",
    "owner_avatar": "https://avatars.githubusercontent.com/u/224399100?v=4",
-   "stars": 7994,
-   "forks": 1124,
+   "stars": 8204,
+   "forks": 1143,
    "open_issues": 48,
    "language": "TypeScript",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-11T22:45:33Z",
+   "pushed_at": "2026-12-12T23:46:08Z",
    "created_at": "2026-03-24T21:52:47Z",
    "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
    "topics": [
@@ -846,32 +876,6 @@
    ],
    "category": "Diffusion Frameworks",
    "momentum": 73,
-   "rank": 24
-  },
-  {
-   "name": "Jellyfish",
-   "full_name": "Forget-C/Jellyfish",
-   "slug": "forget-c-jellyfish",
-   "url": "https://github.com/Forget-C/Jellyfish",
-   "owner": "Forget-C",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/25631506?v=4",
-   "stars": 7641,
-   "forks": 1300,
-   "open_issues": 12,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-10T13:03:05Z",
-   "created_at": "2026-03-06T09:20:08Z",
-   "description": "开源 AI短剧生成与短剧制作工作台，支持剧本拆解、短剧分镜、角色一致性管理和视频生成。Open-source AI short drama studio for storyboarding and video generation.",
-   "topics": [
-    "ai",
-    "ai-short-drama",
-    "short-drama",
-    "storyboarding",
-    "video-generation"
-   ],
-   "category": "Video Generation",
-   "momentum": 73,
    "rank": 25
   },
   {
@@ -881,12 +885,12 @@
    "url": "https://github.com/ArcReel/ArcReel",
    "owner": "ArcReel",
    "owner_avatar": "https://avatars.githubusercontent.com/u/260027147?v=4",
-   "stars": 7545,
-   "forks": 1485,
-   "open_issues": 85,
+   "stars": 7575,
+   "forks": 1487,
+   "open_issues": 98,
    "language": "Python",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-11T20:42:33Z",
+   "pushed_at": "2026-12-13T00:49:27Z",
    "created_at": "2026-02-07T08:17:10Z",
    "description": "AI Agent 驱动的开源可自部署视频工作台：将小说与剧本转为角色、场景、道具资产、分镜、视频和剪映草稿，支持跨镜头一致性、多供应商与费用追踪 | Self-hosted AI video workspace for stories, storyboards and short-form video production",
    "topics": [
@@ -923,11 +927,11 @@
    "owner": "vladmandic",
    "owner_avatar": "https://avatars.githubusercontent.com/u/57876960?v=4",
    "stars": 7396,
-   "forks": 585,
-   "open_issues": 55,
+   "forks": 586,
+   "open_issues": 56,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-11T17:14:37Z",
+   "pushed_at": "2026-12-12T17:52:06Z",
    "created_at": "2022-12-24T20:59:11Z",
    "description": "SD.Next: All-in-one WebUI for AI generative image and video creation, captioning and processing",
    "topics": [
@@ -955,10 +959,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/117393426?v=4",
    "stars": 7337,
    "forks": 738,
-   "open_issues": 136,
+   "open_issues": 140,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-12T02:16:14Z",
+   "pushed_at": "2026-12-13T01:01:18Z",
    "created_at": "2022-10-11T20:03:20Z",
    "description": "A repository of models, textual inversions, and more",
    "topics": [
@@ -1001,13 +1005,39 @@
    "rank": 29
   },
   {
+   "name": "Jellyfish",
+   "full_name": "Forget-C/Jellyfish",
+   "slug": "forget-c-jellyfish",
+   "url": "https://github.com/Forget-C/Jellyfish",
+   "owner": "Forget-C",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/25631506?v=4",
+   "stars": 7654,
+   "forks": 1302,
+   "open_issues": 12,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-10T13:03:05Z",
+   "created_at": "2026-03-06T09:20:08Z",
+   "description": "开源 AI短剧生成与短剧制作工作台，支持剧本拆解、短剧分镜、角色一致性管理和视频生成。Open-source AI short drama studio for storyboarding and video generation.",
+   "topics": [
+    "ai",
+    "ai-short-drama",
+    "short-drama",
+    "storyboarding",
+    "video-generation"
+   ],
+   "category": "Video Generation",
+   "momentum": 72,
+   "rank": 30
+  },
+  {
    "name": "dramaclaw",
    "full_name": "dramaclaw/dramaclaw",
    "slug": "dramaclaw-dramaclaw",
    "url": "https://github.com/dramaclaw/dramaclaw",
    "owner": "dramaclaw",
    "owner_avatar": "https://avatars.githubusercontent.com/u/271427583?v=4",
-   "stars": 6545,
+   "stars": 6548,
    "forks": 1021,
    "open_issues": 124,
    "language": "Python",
@@ -1038,7 +1068,7 @@
    ],
    "category": "Video Generation",
    "momentum": 72,
-   "rank": 30
+   "rank": 31
   },
   {
    "name": "anidoodle",
@@ -1047,8 +1077,8 @@
    "url": "https://github.com/alexgreensh/anidoodle",
    "owner": "alexgreensh",
    "owner_avatar": "https://avatars.githubusercontent.com/u/210140430?v=4",
-   "stars": 3063,
-   "forks": 276,
+   "stars": 3098,
+   "forks": 279,
    "open_issues": 10,
    "language": "TypeScript",
    "license": "Apache-2.0",
@@ -1079,36 +1109,6 @@
    ],
    "category": "Image Models",
    "momentum": 72,
-   "rank": 31
-  },
-  {
-   "name": "StabilityMatrix",
-   "full_name": "LykosAI/StabilityMatrix",
-   "slug": "lykosai-stabilitymatrix",
-   "url": "https://github.com/LykosAI/StabilityMatrix",
-   "owner": "LykosAI",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/136279213?v=4",
-   "stars": 9128,
-   "forks": 637,
-   "open_issues": 181,
-   "language": "C#",
-   "license": "AGPL-3.0",
-   "pushed_at": "2026-11-24T02:27:37Z",
-   "created_at": "2023-06-13T05:20:38Z",
-   "description": "Multi-Platform Package Manager for Stable Diffusion",
-   "topics": [
-    "ai",
-    "automatic1111",
-    "avalonia",
-    "comfyui",
-    "dotnet",
-    "python",
-    "sd-webui",
-    "stable-diffusion",
-    "text2image"
-   ],
-   "category": "ComfyUI & Nodes",
-   "momentum": 71,
    "rank": 32
   },
   {
@@ -1148,7 +1148,7 @@
    "owner": "swyxio",
    "owner_avatar": "https://avatars.githubusercontent.com/u/6764957?v=4",
    "stars": 6256,
-   "forks": 562,
+   "forks": 563,
    "open_issues": 11,
    "language": "HTML",
    "license": "MIT",
@@ -1175,9 +1175,9 @@
    "url": "https://github.com/darkzOGx/youtube-automation-agent",
    "owner": "darkzOGx",
    "owner_avatar": "https://avatars.githubusercontent.com/u/128010917?v=4",
-   "stars": 5600,
-   "forks": 1776,
-   "open_issues": 28,
+   "stars": 5613,
+   "forks": 1781,
+   "open_issues": 32,
    "language": "JavaScript",
    "license": "MIT",
    "pushed_at": "2026-12-11T20:43:59Z",
@@ -1216,9 +1216,9 @@
    "url": "https://github.com/mcmonkeyprojects/SwarmUI",
    "owner": "mcmonkeyprojects",
    "owner_avatar": "https://avatars.githubusercontent.com/u/43497670?v=4",
-   "stars": 4881,
-   "forks": 504,
-   "open_issues": 150,
+   "stars": 4884,
+   "forks": 505,
+   "open_issues": 151,
    "language": "C#",
    "license": "MIT",
    "pushed_at": "2026-12-11T05:11:51Z",
@@ -1246,8 +1246,8 @@
    "url": "https://github.com/HeyChengC/vibe-knowledge-film",
    "owner": "HeyChengC",
    "owner_avatar": "https://avatars.githubusercontent.com/u/225344205?v=4",
-   "stars": 1940,
-   "forks": 164,
+   "stars": 1952,
+   "forks": 166,
    "open_issues": 2,
    "language": "JavaScript",
    "license": "NOASSERTION",
@@ -1281,9 +1281,9 @@
    "url": "https://github.com/hao-ai-lab/FastVideo",
    "owner": "hao-ai-lab",
    "owner_avatar": "https://avatars.githubusercontent.com/u/149045815?v=4",
-   "stars": 4884,
-   "forks": 539,
-   "open_issues": 157,
+   "stars": 4886,
+   "forks": 541,
+   "open_issues": 158,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-09T06:39:00Z",
@@ -1329,51 +1329,18 @@
    "rank": 39
   },
   {
-   "name": "SageAttention",
-   "full_name": "thu-ml/SageAttention",
-   "slug": "thu-ml-sageattention",
-   "url": "https://github.com/thu-ml/SageAttention",
-   "owner": "thu-ml",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/19198992?v=4",
-   "stars": 4043,
-   "forks": 579,
-   "open_issues": 217,
-   "language": "Cuda",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-04T07:56:37Z",
-   "created_at": "2024-10-03T09:33:18Z",
-   "description": "[ICLR2025, ICML2025, NeurIPS2025 Spotlight] Quantized Attention achieves speedup of 2-5x compared to FlashAttention, without losing end-to-end metrics across language, image, and video models.",
-   "topics": [
-    "attention",
-    "cuda",
-    "efficient-attention",
-    "inference-acceleration",
-    "llm",
-    "llm-infra",
-    "mlsys",
-    "quantization",
-    "triton",
-    "video-generate",
-    "video-generation",
-    "vit"
-   ],
-   "category": "Video Generation",
-   "momentum": 69,
-   "rank": 40
-  },
-  {
    "name": "forge-neo-remi",
    "full_name": "beautifulrem/forge-neo-remi",
    "slug": "beautifulrem-forge-neo-remi",
    "url": "https://github.com/beautifulrem/forge-neo-remi",
    "owner": "beautifulrem",
    "owner_avatar": "https://avatars.githubusercontent.com/u/98527099?v=4",
-   "stars": 3316,
+   "stars": 3522,
    "forks": 104,
    "open_issues": 0,
    "language": "Python",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-11T01:44:06Z",
+   "pushed_at": "2026-12-12T20:07:01Z",
    "created_at": "2026-08-03T22:03:16Z",
    "description": "A faster, Gradio-free AI image workbench built on Forge Neo with broader model support.",
    "topics": [
@@ -1400,7 +1367,7 @@
    ],
    "category": "WebUIs & Apps",
    "momentum": 69,
-   "rank": 41
+   "rank": 40
   },
   {
    "name": "LightX2V",
@@ -1409,12 +1376,12 @@
    "url": "https://github.com/ModelTC/LightX2V",
    "owner": "ModelTC",
    "owner_avatar": "https://avatars.githubusercontent.com/u/69665675?v=4",
-   "stars": 3076,
-   "forks": 316,
-   "open_issues": 224,
+   "stars": 3087,
+   "forks": 318,
+   "open_issues": 226,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-11T09:54:20Z",
+   "pushed_at": "2026-12-12T12:14:18Z",
    "created_at": "2025-03-24T10:27:56Z",
    "description": "Lightweight Image Video Action Generation Inference Framework",
    "topics": [
@@ -1431,7 +1398,7 @@
    ],
    "category": "Diffusion Frameworks",
    "momentum": 69,
-   "rank": 42
+   "rank": 41
   },
   {
    "name": "agent-video-toolkit",
@@ -1440,12 +1407,12 @@
    "url": "https://github.com/digitalsamba/agent-video-toolkit",
    "owner": "digitalsamba",
    "owner_avatar": "https://avatars.githubusercontent.com/u/116197983?v=4",
-   "stars": 3007,
-   "forks": 514,
+   "stars": 3015,
+   "forks": 515,
    "open_issues": 3,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-11T23:31:18Z",
+   "pushed_at": "2026-12-12T06:50:34Z",
    "created_at": "2025-12-09T20:33:03Z",
    "description": "Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents",
    "topics": [
@@ -1472,7 +1439,7 @@
    ],
    "category": "Video Generation",
    "momentum": 69,
-   "rank": 43
+   "rank": 42
   },
   {
    "name": "SimpleTuner",
@@ -1483,10 +1450,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/59658056?v=4",
    "stars": 2966,
    "forks": 298,
-   "open_issues": 5,
+   "open_issues": 4,
    "language": "Python",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-12T02:17:51Z",
+   "pushed_at": "2026-12-13T00:31:08Z",
    "created_at": "2023-05-28T18:01:02Z",
    "description": "A general fine-tuning kit geared toward image/video/audio diffusion models.",
    "topics": [
@@ -1499,7 +1466,7 @@
    ],
    "category": "Diffusion Frameworks",
    "momentum": 69,
-   "rank": 44
+   "rank": 43
   },
   {
    "name": "openjutsu",
@@ -1508,8 +1475,8 @@
    "url": "https://github.com/D3voz/openjutsu",
    "owner": "D3voz",
    "owner_avatar": "https://avatars.githubusercontent.com/u/139697969?v=4",
-   "stars": 2883,
-   "forks": 485,
+   "stars": 2890,
+   "forks": 488,
    "open_issues": 52,
    "language": "TypeScript",
    "license": "MIT",
@@ -1527,7 +1494,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 69,
-   "rank": 45
+   "rank": 44
   },
   {
    "name": "LTX-Video",
@@ -1536,8 +1503,8 @@
    "url": "https://github.com/Lightricks/LTX-Video",
    "owner": "Lightricks",
    "owner_avatar": "https://avatars.githubusercontent.com/u/3170348?v=4",
-   "stars": 11673,
-   "forks": 1290,
+   "stars": 11681,
+   "forks": 1293,
    "open_issues": 110,
    "language": "Python",
    "license": "Apache-2.0",
@@ -1554,7 +1521,7 @@
    ],
    "category": "Video Generation",
    "momentum": 68,
-   "rank": 46
+   "rank": 45
   },
   {
    "name": "easydiffusion",
@@ -1580,71 +1547,7 @@
    ],
    "category": "WebUIs & Apps",
    "momentum": 68,
-   "rank": 47
-  },
-  {
-   "name": "html-video",
-   "full_name": "nexu-io/html-video",
-   "slug": "nexu-io-html-video",
-   "url": "https://github.com/nexu-io/html-video",
-   "owner": "nexu-io",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/263625318?v=4",
-   "stars": 5020,
-   "forks": 614,
-   "open_issues": 59,
-   "language": "HTML",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-17T06:20:16Z",
-   "created_at": "2026-05-27T02:08:11Z",
-   "description": "Programmatic video for coding agents — HTML to video on your laptop. Turn HTML, CSS & data into real MP4s with pluggable render engines, 21 templates, AI soundtrack. Apache-2.0, no per-render fees. An official project by the Open Design team.",
-   "topics": [
-    "ai-agent",
-    "apache-2",
-    "coding-agent",
-    "css",
-    "ffmpeg",
-    "html",
-    "html-to-video",
-    "hyperframes",
-    "mp4",
-    "open-design",
-    "open-source",
-    "programmatic-video",
-    "video",
-    "video-as-code",
-    "video-generation"
-   ],
-   "category": "Video Generation",
-   "momentum": 67,
-   "rank": 48
-  },
-  {
-   "name": "ComfyUI-RMBG",
-   "full_name": "1038lab/ComfyUI-RMBG",
-   "slug": "1038lab-comfyui-rmbg",
-   "url": "https://github.com/1038lab/ComfyUI-RMBG",
-   "owner": "1038lab",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/129358391?v=4",
-   "stars": 2286,
-   "forks": 145,
-   "open_issues": 1,
-   "language": "Python",
-   "license": "GPL-3.0",
-   "pushed_at": "2026-12-07T19:22:46Z",
-   "created_at": "2024-11-14T17:48:27Z",
-   "description": "A ComfyUI custom node designed for advanced image background removal and object, face, clothes, and fashion segmentation, utilizing multiple models including RMBG-2.0, VRMBG-3.0, FeyNoBg, Finegrain Box Segmenter, INSPYRENET, BEN, BEN2, BEN3, BiRefNet, Lucida, SDMatte, SAM, SAM2, SAM3, Florence-2, YOLOv8/YOLO11, Big-Lama, and GroundingDINO.",
-   "topics": [
-    "comfyui",
-    "comfyui-nodes",
-    "image",
-    "mask",
-    "remove-background",
-    "segmentation",
-    "stable-diffusion"
-   ],
-   "category": "ComfyUI & Nodes",
-   "momentum": 67,
-   "rank": 49
+   "rank": 46
   },
   {
    "name": "ai_story",
@@ -1653,8 +1556,8 @@
    "url": "https://github.com/xhongc/ai_story",
    "owner": "xhongc",
    "owner_avatar": "https://avatars.githubusercontent.com/u/29135056?v=4",
-   "stars": 2208,
-   "forks": 400,
+   "stars": 2211,
+   "forks": 402,
    "open_issues": 7,
    "language": "Python",
    "license": "",
@@ -1685,7 +1588,7 @@
    ],
    "category": "Video Generation",
    "momentum": 67,
-   "rank": 50
+   "rank": 47
   },
   {
    "name": "dsh-image-gen",
@@ -1694,8 +1597,8 @@
    "url": "https://github.com/shanliuling/dsh-image-gen",
    "owner": "shanliuling",
    "owner_avatar": "https://avatars.githubusercontent.com/u/83563400?v=4",
-   "stars": 2081,
-   "forks": 186,
+   "stars": 2095,
+   "forks": 187,
    "open_issues": 13,
    "language": "TypeScript",
    "license": "Apache-2.0",
@@ -1717,43 +1620,43 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 67,
-   "rank": 51
+   "rank": 48
   },
   {
-   "name": "was-node-suite-comfyui",
-   "full_name": "WASasquatch/was-node-suite-comfyui",
-   "slug": "wasasquatch-was-node-suite-comfyui",
-   "url": "https://github.com/WASasquatch/was-node-suite-comfyui",
-   "owner": "WASasquatch",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/1151589?v=4",
-   "stars": 1916,
-   "forks": 310,
-   "open_issues": 3,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-12-11T19:53:24Z",
-   "created_at": "2023-03-24T03:36:16Z",
-   "description": "WAS-NS v3 Reborn; Tools for image processing, filters, masking, text, logic, numbers, latents, files, 3D scenes, and animation.",
+   "name": "html-video",
+   "full_name": "nexu-io/html-video",
+   "slug": "nexu-io-html-video",
+   "url": "https://github.com/nexu-io/html-video",
+   "owner": "nexu-io",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/263625318?v=4",
+   "stars": 5022,
+   "forks": 615,
+   "open_issues": 61,
+   "language": "HTML",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-11-17T06:20:16Z",
+   "created_at": "2026-05-27T02:08:11Z",
+   "description": "Programmatic video for coding agents — HTML to video on your laptop. Turn HTML, CSS & data into real MP4s with pluggable render engines, 21 templates, AI soundtrack. Apache-2.0, no per-render fees. An official project by the Open Design team.",
    "topics": [
-    "animation",
-    "comfyui",
-    "document-processing",
-    "filter",
-    "hdr-image",
-    "image-manipulation",
-    "image-processing",
-    "layers",
-    "masking",
-    "perlin-noise",
-    "pixel-art",
-    "three-js",
-    "threejs",
-    "torch",
-    "voronoi-noise"
+    "ai-agent",
+    "apache-2",
+    "coding-agent",
+    "css",
+    "ffmpeg",
+    "html",
+    "html-to-video",
+    "hyperframes",
+    "mp4",
+    "open-design",
+    "open-source",
+    "programmatic-video",
+    "video",
+    "video-as-code",
+    "video-generation"
    ],
-   "category": "ComfyUI & Nodes",
-   "momentum": 67,
-   "rank": 52
+   "category": "Video Generation",
+   "momentum": 66,
+   "rank": 49
   },
   {
    "name": "echomimic_v2",
@@ -1762,8 +1665,8 @@
    "url": "https://github.com/antgroup/echomimic_v2",
    "owner": "antgroup",
    "owner_avatar": "https://avatars.githubusercontent.com/u/37703784?v=4",
-   "stars": 4697,
-   "forks": 564,
+   "stars": 4699,
+   "forks": 565,
    "open_issues": 80,
    "language": "Python",
    "license": "Apache-2.0",
@@ -1782,7 +1685,7 @@
    ],
    "category": "Video Generation",
    "momentum": 66,
-   "rank": 53
+   "rank": 50
   },
   {
    "name": "lite.ai.toolkit",
@@ -1791,8 +1694,8 @@
    "url": "https://github.com/xlite-dev/lite.ai.toolkit",
    "owner": "xlite-dev",
    "owner_avatar": "https://avatars.githubusercontent.com/u/204302598?v=4",
-   "stars": 4453,
-   "forks": 783,
+   "stars": 4454,
+   "forks": 782,
    "open_issues": 1,
    "language": "C++",
    "license": "GPL-3.0",
@@ -1817,7 +1720,7 @@
    ],
    "category": "Image Models",
    "momentum": 66,
-   "rank": 54
+   "rank": 51
   },
   {
    "name": "ComfyUI-SeedVR2_VideoUpscaler",
@@ -1826,8 +1729,8 @@
    "url": "https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler",
    "owner": "numz",
    "owner_avatar": "https://avatars.githubusercontent.com/u/800903?v=4",
-   "stars": 3031,
-   "forks": 262,
+   "stars": 3032,
+   "forks": 263,
    "open_issues": 0,
    "language": "Python",
    "license": "Apache-2.0",
@@ -1843,7 +1746,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 66,
-   "rank": 55
+   "rank": 52
   },
   {
    "name": "ComfyUI-Prompt-Assistant",
@@ -1869,7 +1772,35 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 66,
-   "rank": 56
+   "rank": 53
+  },
+  {
+   "name": "ComfyUI-RMBG",
+   "full_name": "1038lab/ComfyUI-RMBG",
+   "slug": "1038lab-comfyui-rmbg",
+   "url": "https://github.com/1038lab/ComfyUI-RMBG",
+   "owner": "1038lab",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/129358391?v=4",
+   "stars": 2286,
+   "forks": 145,
+   "open_issues": 1,
+   "language": "Python",
+   "license": "GPL-3.0",
+   "pushed_at": "2026-12-07T19:22:46Z",
+   "created_at": "2024-11-14T17:48:27Z",
+   "description": "A ComfyUI custom node designed for advanced image background removal and object, face, clothes, and fashion segmentation, utilizing multiple models including RMBG-2.0, VRMBG-3.0, FeyNoBg, Finegrain Box Segmenter, INSPYRENET, BEN, BEN2, BEN3, BiRefNet, Lucida, SDMatte, SAM, SAM2, SAM3, Florence-2, YOLOv8/YOLO11, Big-Lama, and GroundingDINO.",
+   "topics": [
+    "comfyui",
+    "comfyui-nodes",
+    "image",
+    "mask",
+    "remove-background",
+    "segmentation",
+    "stable-diffusion"
+   ],
+   "category": "ComfyUI & Nodes",
+   "momentum": 66,
+   "rank": 54
   },
   {
    "name": "triangle",
@@ -1898,7 +1829,43 @@
    ],
    "category": "Image Models",
    "momentum": 66,
-   "rank": 57
+   "rank": 55
+  },
+  {
+   "name": "was-node-suite-comfyui",
+   "full_name": "WASasquatch/was-node-suite-comfyui",
+   "slug": "wasasquatch-was-node-suite-comfyui",
+   "url": "https://github.com/WASasquatch/was-node-suite-comfyui",
+   "owner": "WASasquatch",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/1151589?v=4",
+   "stars": 1918,
+   "forks": 311,
+   "open_issues": 3,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-12-11T19:53:24Z",
+   "created_at": "2023-03-24T03:36:16Z",
+   "description": "WAS-NS v3 Reborn; Tools for image processing, filters, masking, text, logic, numbers, latents, files, 3D scenes, and animation.",
+   "topics": [
+    "animation",
+    "comfyui",
+    "document-processing",
+    "filter",
+    "hdr-image",
+    "image-manipulation",
+    "image-processing",
+    "layers",
+    "masking",
+    "perlin-noise",
+    "pixel-art",
+    "three-js",
+    "threejs",
+    "torch",
+    "voronoi-noise"
+   ],
+   "category": "ComfyUI & Nodes",
+   "momentum": 66,
+   "rank": 56
   },
   {
    "name": "ComfyUI-Docker",
@@ -1908,7 +1875,7 @@
    "owner": "YanWenKun",
    "owner_avatar": "https://avatars.githubusercontent.com/u/58008456?v=4",
    "stars": 1714,
-   "forks": 238,
+   "forks": 239,
    "open_issues": 31,
    "language": "Dockerfile",
    "license": "NOASSERTION",
@@ -1922,100 +1889,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 66,
-   "rank": 58
-  },
-  {
-   "name": "ai-moive-studio",
-   "full_name": "869413421/ai-moive-studio",
-   "slug": "869413421-ai-moive-studio",
-   "url": "https://github.com/869413421/ai-moive-studio",
-   "owner": "869413421",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/34049702?v=4",
-   "stars": 1687,
-   "forks": 256,
-   "open_issues": 6,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-09T10:16:22Z",
-   "created_at": "2025-11-10T03:31:20Z",
-   "description": "自然语言驱动的无限画布工作流 Agent，让 AI 视频创作第一次真正变成可编辑的工作流。   AICON 面向创作者，提供从剧本拆解、分镜生成、素材生成、视频合成到内容分发的一整套能力。   不是只给你一个输入框，而是让你用自然语言和无限画布一起驱动创作，把文本、图片、视频节点组织成完整链路，真正把“从灵感到   成片”放进一个系统里完成。",
-   "topics": [
-    "ai",
-    "ai-agents",
-    "ai-video",
-    "image-to-video",
-    "infinite-canvas",
-    "movie",
-    "self-hosted",
-    "storyboard",
-    "text-to-video",
-    "video",
-    "video-generation",
-    "workflow-automation"
-   ],
-   "category": "Video Generation",
-   "momentum": 66,
-   "rank": 59
-  },
-  {
-   "name": "Director",
-   "full_name": "video-db/Director",
-   "slug": "video-db-director",
-   "url": "https://github.com/video-db/Director",
-   "owner": "video-db",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/153916972?v=4",
-   "stars": 1607,
-   "forks": 260,
-   "open_issues": 35,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-12-10T13:35:19Z",
-   "created_at": "2024-10-14T16:22:12Z",
-   "description": "AI video agents framework for next-gen video interactions and workflows.",
-   "topics": [
-    "agent",
-    "agent-framework",
-    "ai-agents",
-    "framework",
-    "llm",
-    "openai",
-    "rag",
-    "search",
-    "text-to-video",
-    "video-editing",
-    "video-processing",
-    "videodb"
-   ],
-   "category": "Video Generation",
-   "momentum": 66,
-   "rank": 60
-  },
-  {
-   "name": "Jeveration",
-   "full_name": "Carol-lyh/Jeveration",
-   "slug": "carol-lyh-jeveration",
-   "url": "https://github.com/Carol-lyh/Jeveration",
-   "owner": "Carol-lyh",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/74819643?v=4",
-   "stars": 329,
-   "forks": 27,
-   "open_issues": 4,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-23T10:54:14Z",
-   "created_at": "2026-11-18T05:29:00Z",
-   "description": "[arXiv] Jeveration: System One Models Now Generate. https://arxiv.org/abs/2611.24738",
-   "topics": [
-    "dense-prediction",
-    "image-generation",
-    "image-to-image",
-    "pytorch",
-    "text-to-image",
-    "vision-language-model"
-   ],
-   "category": "Image Models",
-   "momentum": 66,
-   "rank": 61
+   "rank": 57
   },
   {
    "name": "lora-scripts",
@@ -2040,38 +1914,7 @@
    ],
    "category": "Training & Fine-tuning",
    "momentum": 65,
-   "rank": 62
-  },
-  {
-   "name": "transformerlab-app",
-   "full_name": "transformerlab/transformerlab-app",
-   "slug": "transformerlab-transformerlab-app",
-   "url": "https://github.com/transformerlab/transformerlab-app",
-   "owner": "transformerlab",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/148471416?v=4",
-   "stars": 5204,
-   "forks": 551,
-   "open_issues": 34,
-   "language": "Python",
-   "license": "AGPL-3.0",
-   "pushed_at": "2026-11-05T09:32:59Z",
-   "created_at": "2023-12-24T22:09:14Z",
-   "description": "The open source research environment for AI researchers to seamlessly train, evaluate, and scale models from local hardware to GPU clusters.",
-   "topics": [
-    "diffusion",
-    "diffusion-models",
-    "electron",
-    "llama",
-    "llms",
-    "lora",
-    "mlx",
-    "rlhf",
-    "stability-diffusion",
-    "transformers"
-   ],
-   "category": "Training & Fine-tuning",
-   "momentum": 65,
-   "rank": 63
+   "rank": 58
   },
   {
    "name": "ComfyUI-LTXVideo",
@@ -2080,8 +1923,8 @@
    "url": "https://github.com/Lightricks/ComfyUI-LTXVideo",
    "owner": "Lightricks",
    "owner_avatar": "https://avatars.githubusercontent.com/u/3170348?v=4",
-   "stars": 4322,
-   "forks": 527,
+   "stars": 4323,
+   "forks": 530,
    "open_issues": 138,
    "language": "Python",
    "license": "NOASSERTION",
@@ -2099,7 +1942,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 65,
-   "rank": 64
+   "rank": 59
   },
   {
    "name": "Seedance-3-API",
@@ -2108,7 +1951,7 @@
    "url": "https://github.com/Anil-matcha/Seedance-3-API",
    "owner": "Anil-matcha",
    "owner_avatar": "https://avatars.githubusercontent.com/u/4326215?v=4",
-   "stars": 2152,
+   "stars": 2153,
    "forks": 394,
    "open_issues": 0,
    "language": "",
@@ -2140,7 +1983,40 @@
    ],
    "category": "Video Generation",
    "momentum": 65,
-   "rank": 65
+   "rank": 60
+  },
+  {
+   "name": "ai-moive-studio",
+   "full_name": "869413421/ai-moive-studio",
+   "slug": "869413421-ai-moive-studio",
+   "url": "https://github.com/869413421/ai-moive-studio",
+   "owner": "869413421",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/34049702?v=4",
+   "stars": 1687,
+   "forks": 257,
+   "open_issues": 6,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-09T10:16:22Z",
+   "created_at": "2025-11-10T03:31:20Z",
+   "description": "自然语言驱动的无限画布工作流 Agent，让 AI 视频创作第一次真正变成可编辑的工作流。   AICON 面向创作者，提供从剧本拆解、分镜生成、素材生成、视频合成到内容分发的一整套能力。   不是只给你一个输入框，而是让你用自然语言和无限画布一起驱动创作，把文本、图片、视频节点组织成完整链路，真正把“从灵感到   成片”放进一个系统里完成。",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "ai-video",
+    "image-to-video",
+    "infinite-canvas",
+    "movie",
+    "self-hosted",
+    "storyboard",
+    "text-to-video",
+    "video",
+    "video-generation",
+    "workflow-automation"
+   ],
+   "category": "Video Generation",
+   "momentum": 65,
+   "rank": 61
   },
   {
    "name": "clipforge",
@@ -2149,8 +2025,8 @@
    "url": "https://github.com/xixihhhh/clipforge",
    "owner": "xixihhhh",
    "owner_avatar": "https://avatars.githubusercontent.com/u/60566571?v=4",
-   "stars": 1652,
-   "forks": 371,
+   "stars": 1664,
+   "forks": 372,
    "open_issues": 0,
    "language": "TypeScript",
    "license": "AGPL-3.0",
@@ -2181,7 +2057,67 @@
    ],
    "category": "Video Generation",
    "momentum": 65,
-   "rank": 66
+   "rank": 62
+  },
+  {
+   "name": "Director",
+   "full_name": "video-db/Director",
+   "slug": "video-db-director",
+   "url": "https://github.com/video-db/Director",
+   "owner": "video-db",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/153916972?v=4",
+   "stars": 1607,
+   "forks": 260,
+   "open_issues": 35,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-12-10T13:35:19Z",
+   "created_at": "2024-10-14T16:22:12Z",
+   "description": "AI video agents framework for next-gen video interactions and workflows.",
+   "topics": [
+    "agent",
+    "agent-framework",
+    "ai-agents",
+    "framework",
+    "llm",
+    "openai",
+    "rag",
+    "search",
+    "text-to-video",
+    "video-editing",
+    "video-processing",
+    "videodb"
+   ],
+   "category": "Video Generation",
+   "momentum": 65,
+   "rank": 63
+  },
+  {
+   "name": "Jeveration",
+   "full_name": "Carol-lyh/Jeveration",
+   "slug": "carol-lyh-jeveration",
+   "url": "https://github.com/Carol-lyh/Jeveration",
+   "owner": "Carol-lyh",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/74819643?v=4",
+   "stars": 331,
+   "forks": 26,
+   "open_issues": 4,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-11-23T10:54:14Z",
+   "created_at": "2026-11-18T05:29:00Z",
+   "description": "[arXiv] Jeveration: System One Models Now Generate. https://arxiv.org/abs/2611.24738",
+   "topics": [
+    "dense-prediction",
+    "image-generation",
+    "image-to-image",
+    "pytorch",
+    "text-to-image",
+    "vision-language-model"
+   ],
+   "category": "Image Models",
+   "momentum": 65,
+   "rank": 64
   },
   {
    "name": "HunyuanVideo",
@@ -2191,8 +2127,8 @@
    "owner": "Tencent-Hunyuan",
    "owner_avatar": "https://avatars.githubusercontent.com/u/210980732?v=4",
    "stars": 12890,
-   "forks": 1428,
-   "open_issues": 190,
+   "forks": 1430,
+   "open_issues": 191,
    "language": "Python",
    "license": "NOASSERTION",
    "pushed_at": "2026-10-08T08:57:37Z",
@@ -2205,7 +2141,38 @@
    ],
    "category": "Video Generation",
    "momentum": 64,
-   "rank": 67
+   "rank": 65
+  },
+  {
+   "name": "transformerlab-app",
+   "full_name": "transformerlab/transformerlab-app",
+   "slug": "transformerlab-transformerlab-app",
+   "url": "https://github.com/transformerlab/transformerlab-app",
+   "owner": "transformerlab",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/148471416?v=4",
+   "stars": 5204,
+   "forks": 551,
+   "open_issues": 34,
+   "language": "Python",
+   "license": "AGPL-3.0",
+   "pushed_at": "2026-11-05T09:32:59Z",
+   "created_at": "2023-12-24T22:09:14Z",
+   "description": "The open source research environment for AI researchers to seamlessly train, evaluate, and scale models from local hardware to GPU clusters.",
+   "topics": [
+    "diffusion",
+    "diffusion-models",
+    "electron",
+    "llama",
+    "llms",
+    "lora",
+    "mlx",
+    "rlhf",
+    "stability-diffusion",
+    "transformers"
+   ],
+   "category": "Training & Fine-tuning",
+   "momentum": 64,
+   "rank": 66
   },
   {
    "name": "sd-ppp",
@@ -2214,7 +2181,7 @@
    "url": "https://github.com/zombieyang/sd-ppp",
    "owner": "zombieyang",
    "owner_avatar": "https://avatars.githubusercontent.com/u/5595819?v=4",
-   "stars": 2227,
+   "stars": 2228,
    "forks": 126,
    "open_issues": 68,
    "language": "JavaScript",
@@ -2236,7 +2203,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 64,
-   "rank": 68
+   "rank": 67
   },
   {
    "name": "glisp",
@@ -2264,7 +2231,7 @@
    ],
    "category": "Image Models",
    "momentum": 64,
-   "rank": 69
+   "rank": 68
   },
   {
    "name": "Wan2.2",
@@ -2273,9 +2240,9 @@
    "url": "https://github.com/Wan-Video/Wan2.2",
    "owner": "Wan-Video",
    "owner_avatar": "https://avatars.githubusercontent.com/u/200620180?v=4",
-   "stars": 19554,
-   "forks": 2677,
-   "open_issues": 374,
+   "stars": 19654,
+   "forks": 2705,
+   "open_issues": 376,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-09-21T06:16:22Z",
@@ -2287,7 +2254,7 @@
    ],
    "category": "Video Generation",
    "momentum": 63,
-   "rank": 70
+   "rank": 69
   },
   {
    "name": "pts",
@@ -2296,7 +2263,7 @@
    "url": "https://github.com/williamngan/pts",
    "owner": "williamngan",
    "owner_avatar": "https://avatars.githubusercontent.com/u/4358746?v=4",
-   "stars": 5378,
+   "stars": 5379,
    "forks": 185,
    "open_issues": 22,
    "language": "TypeScript",
@@ -2323,7 +2290,7 @@
    ],
    "category": "Image Models",
    "momentum": 63,
-   "rank": 71
+   "rank": 70
   },
   {
    "name": "TurboDiffusion",
@@ -2354,7 +2321,7 @@
    ],
    "category": "Video Generation",
    "momentum": 63,
-   "rank": 72
+   "rank": 71
   },
   {
    "name": "ComfyUI-Easy-Install",
@@ -2363,8 +2330,8 @@
    "url": "https://github.com/Tavris1/ComfyUI-Easy-Install",
    "owner": "Tavris1",
    "owner_avatar": "https://avatars.githubusercontent.com/u/36665424?v=4",
-   "stars": 2170,
-   "forks": 194,
+   "stars": 2173,
+   "forks": 193,
    "open_issues": 0,
    "language": "PowerShell",
    "license": "MIT",
@@ -2383,7 +2350,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 63,
-   "rank": 73
+   "rank": 72
   },
   {
    "name": "qvac",
@@ -2392,12 +2359,12 @@
    "url": "https://github.com/tetherto/qvac",
    "owner": "tetherto",
    "owner_avatar": "https://avatars.githubusercontent.com/u/10565375?v=4",
-   "stars": 917,
+   "stars": 923,
    "forks": 189,
-   "open_issues": 99,
+   "open_issues": 103,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-12T01:50:09Z",
+   "pushed_at": "2026-12-12T17:30:43Z",
    "created_at": "2026-01-03T01:59:01Z",
    "description": "Open-source local AI SDK - run AI on-device with no cloud, no API keys. Supports GGUF, RAG, image, music, and video generation, speech-to-text, P2P inference, and more. Cross-platform: Linux, macOS, Windows, Android, iOS.",
    "topics": [
@@ -2424,36 +2391,7 @@
    ],
    "category": "Video Generation",
    "momentum": 63,
-   "rank": 74
-  },
-  {
-   "name": "waoowaoo",
-   "full_name": "waooAI/waoowaoo",
-   "slug": "waooai-waoowaoo",
-   "url": "https://github.com/waooAI/waoowaoo",
-   "owner": "waooAI",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/264387079?v=4",
-   "stars": 15090,
-   "forks": 3257,
-   "open_issues": 144,
-   "language": "TypeScript",
-   "license": "NOASSERTION",
-   "pushed_at": "2026-09-21T10:39:25Z",
-   "created_at": "2026-01-22T12:09:36Z",
-   "description": "首家工业级全流程 AI 影视生产平台。Industry-first professional AI Agent platform for controllable film & video production. From shorts to live-action with Hollywood-standard workflows.",
-   "topics": [
-    "ai-agent",
-    "ai-agents",
-    "automation",
-    "film-production",
-    "generative-ai",
-    "short-drama",
-    "storyboard",
-    "video-generation"
-   ],
-   "category": "Video Generation",
-   "momentum": 62,
-   "rank": 75
+   "rank": 73
   },
   {
    "name": "rgthree-comfy",
@@ -2462,8 +2400,8 @@
    "url": "https://github.com/rgthree/rgthree-comfy",
    "owner": "rgthree",
    "owner_avatar": "https://avatars.githubusercontent.com/u/476360?v=4",
-   "stars": 3752,
-   "forks": 287,
+   "stars": 3755,
+   "forks": 288,
    "open_issues": 324,
    "language": "JavaScript",
    "license": "MIT",
@@ -2477,7 +2415,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 62,
-   "rank": 76
+   "rank": 74
   },
   {
    "name": "animate",
@@ -2486,8 +2424,8 @@
    "url": "https://github.com/cth9191/animate",
    "owner": "cth9191",
    "owner_avatar": "https://avatars.githubusercontent.com/u/129889057?v=4",
-   "stars": 2928,
-   "forks": 355,
+   "stars": 2942,
+   "forks": 357,
    "open_issues": 8,
    "language": "JavaScript",
    "license": "MIT",
@@ -2508,7 +2446,7 @@
    ],
    "category": "Image Models",
    "momentum": 62,
-   "rank": 77
+   "rank": 75
   },
   {
    "name": "BluePixel",
@@ -2518,7 +2456,7 @@
    "owner": "vivo",
    "owner_avatar": "https://avatars.githubusercontent.com/u/33212864?v=4",
    "stars": 913,
-   "forks": 22,
+   "forks": 23,
    "open_issues": 3,
    "language": "Python",
    "license": "Apache-2.0",
@@ -2534,33 +2472,36 @@
    ],
    "category": "Diffusion Frameworks",
    "momentum": 62,
-   "rank": 78
+   "rank": 76
   },
   {
-   "name": "StableSwarmUI",
-   "full_name": "Stability-AI/StableSwarmUI",
-   "slug": "stability-ai-stableswarmui",
-   "url": "https://github.com/Stability-AI/StableSwarmUI",
-   "owner": "Stability-AI",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/100950301?v=4",
-   "stars": 4938,
-   "forks": 402,
-   "open_issues": 67,
-   "language": "C#",
-   "license": "MIT",
-   "pushed_at": "2026-10-15T03:59:33Z",
-   "created_at": "2023-05-12T07:37:09Z",
-   "description": "StableSwarmUI, A Modular Stable Diffusion Web-User-Interface, with an emphasis on making powertools easily accessible, high performance, and extensibility.",
+   "name": "waoowaoo",
+   "full_name": "waooAI/waoowaoo",
+   "slug": "waooai-waoowaoo",
+   "url": "https://github.com/waooAI/waoowaoo",
+   "owner": "waooAI",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/264387079?v=4",
+   "stars": 15090,
+   "forks": 3256,
+   "open_issues": 144,
+   "language": "TypeScript",
+   "license": "NOASSERTION",
+   "pushed_at": "2026-09-21T10:39:25Z",
+   "created_at": "2026-01-22T12:09:36Z",
+   "description": "首家工业级全流程 AI 影视生产平台。Industry-first professional AI Agent platform for controllable film & video production. From shorts to live-action with Hollywood-standard workflows.",
    "topics": [
-    "ai",
-    "image-generation",
-    "stable-diffusion",
-    "stablediffusion",
-    "ui"
+    "ai-agent",
+    "ai-agents",
+    "automation",
+    "film-production",
+    "generative-ai",
+    "short-drama",
+    "storyboard",
+    "video-generation"
    ],
-   "category": "Image Models",
+   "category": "Video Generation",
    "momentum": 61,
-   "rank": 79
+   "rank": 77
   },
   {
    "name": "samila",
@@ -2593,7 +2534,33 @@
    ],
    "category": "Image Models",
    "momentum": 61,
-   "rank": 80
+   "rank": 78
+  },
+  {
+   "name": "StableSwarmUI",
+   "full_name": "Stability-AI/StableSwarmUI",
+   "slug": "stability-ai-stableswarmui",
+   "url": "https://github.com/Stability-AI/StableSwarmUI",
+   "owner": "Stability-AI",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/100950301?v=4",
+   "stars": 4938,
+   "forks": 403,
+   "open_issues": 67,
+   "language": "C#",
+   "license": "MIT",
+   "pushed_at": "2026-10-15T03:59:33Z",
+   "created_at": "2023-05-12T07:37:09Z",
+   "description": "StableSwarmUI, A Modular Stable Diffusion Web-User-Interface, with an emphasis on making powertools easily accessible, high performance, and extensibility.",
+   "topics": [
+    "ai",
+    "image-generation",
+    "stable-diffusion",
+    "stablediffusion",
+    "ui"
+   ],
+   "category": "Image Models",
+   "momentum": 60,
+   "rank": 79
   },
   {
    "name": "kimodo",
@@ -2602,7 +2569,7 @@
    "url": "https://github.com/nv-tlabs/kimodo",
    "owner": "nv-tlabs",
    "owner_avatar": "https://avatars.githubusercontent.com/u/49653101?v=4",
-   "stars": 4594,
+   "stars": 4601,
    "forks": 503,
    "open_issues": 23,
    "language": "Python",
@@ -2613,7 +2580,86 @@
    "topics": [],
    "category": "Image Models",
    "momentum": 60,
+   "rank": 80
+  },
+  {
+   "name": "super-agent-party",
+   "full_name": "heshengtao/super-agent-party",
+   "slug": "heshengtao-super-agent-party",
+   "url": "https://github.com/heshengtao/super-agent-party",
+   "owner": "heshengtao",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/20573295?v=4",
+   "stars": 2872,
+   "forks": 303,
+   "open_issues": 18,
+   "language": "JavaScript",
+   "license": "AGPL-3.0",
+   "pushed_at": "2026-10-27T02:11:54Z",
+   "created_at": "2025-03-08T15:31:51Z",
+   "description": "⭐ All-in-one AI companion! Super Agent Party = Self hosted neuro sama + openclaw! ⭐ 全能AI伴侣！超级智能体派对 = 自托管neuro sama + openclaw!",
+   "topics": [
+    "agent-skills",
+    "ai-companion",
+    "ai-vtuber",
+    "claude-code",
+    "comfyui",
+    "cowork",
+    "discord-bot",
+    "home-assistant",
+    "im-bot",
+    "livestream",
+    "mcp",
+    "neuro-sama",
+    "openclaw",
+    "sap",
+    "sillytavern",
+    "super-agent-party",
+    "vrm"
+   ],
+   "category": "ComfyUI & Nodes",
+   "momentum": 60,
    "rank": 81
+  },
+  {
+   "name": "Helios",
+   "full_name": "PKU-YuanGroup/Helios",
+   "slug": "pku-yuangroup-helios",
+   "url": "https://github.com/PKU-YuanGroup/Helios",
+   "owner": "PKU-YuanGroup",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/135824553?v=4",
+   "stars": 2305,
+   "forks": 206,
+   "open_issues": 55,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-11-01T09:00:35Z",
+   "created_at": "2026-03-02T13:37:00Z",
+   "description": "[TPAMI 2026🔥] Helios: Real Real-Time Long Video Generation Model",
+   "topics": [
+    "acceleration",
+    "diffusion",
+    "diffusion-model",
+    "diffusion-models",
+    "efficient-tuning",
+    "high-quality",
+    "image-to-video",
+    "image2video",
+    "interactive",
+    "long-context",
+    "long-video-generation",
+    "real-time",
+    "text-to-video",
+    "text2video",
+    "video-generation",
+    "video-generator",
+    "video-to-video",
+    "video2video",
+    "world-model",
+    "world-models"
+   ],
+   "category": "Video Generation",
+   "momentum": 60,
+   "rank": 82
   },
   {
    "name": "Papers-in-100-Lines-of-Code",
@@ -2653,87 +2699,8 @@
     "rl"
    ],
    "category": "Image Models",
-   "momentum": 60,
-   "rank": 82
-  },
-  {
-   "name": "super-agent-party",
-   "full_name": "heshengtao/super-agent-party",
-   "slug": "heshengtao-super-agent-party",
-   "url": "https://github.com/heshengtao/super-agent-party",
-   "owner": "heshengtao",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/20573295?v=4",
-   "stars": 2873,
-   "forks": 303,
-   "open_issues": 18,
-   "language": "JavaScript",
-   "license": "AGPL-3.0",
-   "pushed_at": "2026-10-27T02:11:54Z",
-   "created_at": "2025-03-08T15:31:51Z",
-   "description": "⭐ All-in-one AI companion! Super Agent Party = Self hosted neuro sama + openclaw! ⭐ 全能AI伴侣！超级智能体派对 = 自托管neuro sama + openclaw!",
-   "topics": [
-    "agent-skills",
-    "ai-companion",
-    "ai-vtuber",
-    "claude-code",
-    "comfyui",
-    "cowork",
-    "discord-bot",
-    "home-assistant",
-    "im-bot",
-    "livestream",
-    "mcp",
-    "neuro-sama",
-    "openclaw",
-    "sap",
-    "sillytavern",
-    "super-agent-party",
-    "vrm"
-   ],
-   "category": "ComfyUI & Nodes",
-   "momentum": 60,
+   "momentum": 59,
    "rank": 83
-  },
-  {
-   "name": "Helios",
-   "full_name": "PKU-YuanGroup/Helios",
-   "slug": "pku-yuangroup-helios",
-   "url": "https://github.com/PKU-YuanGroup/Helios",
-   "owner": "PKU-YuanGroup",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/135824553?v=4",
-   "stars": 2304,
-   "forks": 206,
-   "open_issues": 55,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-01T09:00:35Z",
-   "created_at": "2026-03-02T13:37:00Z",
-   "description": "[TPAMI 2026🔥] Helios: Real Real-Time Long Video Generation Model",
-   "topics": [
-    "acceleration",
-    "diffusion",
-    "diffusion-model",
-    "diffusion-models",
-    "efficient-tuning",
-    "high-quality",
-    "image-to-video",
-    "image2video",
-    "interactive",
-    "long-context",
-    "long-video-generation",
-    "real-time",
-    "text-to-video",
-    "text2video",
-    "video-generation",
-    "video-generator",
-    "video-to-video",
-    "video2video",
-    "world-model",
-    "world-models"
-   ],
-   "category": "Video Generation",
-   "momentum": 60,
-   "rank": 84
   },
   {
    "name": "Mage",
@@ -2742,8 +2709,8 @@
    "url": "https://github.com/microsoft/Mage",
    "owner": "microsoft",
    "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
-   "stars": 1814,
-   "forks": 185,
+   "stars": 1815,
+   "forks": 186,
    "open_issues": 24,
    "language": "Python",
    "license": "MIT",
@@ -2767,7 +2734,7 @@
    ],
    "category": "Editing & Control",
    "momentum": 59,
-   "rank": 85
+   "rank": 84
   },
   {
    "name": "Google-Colab_Notebooks",
@@ -2808,7 +2775,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 59,
-   "rank": 86
+   "rank": 85
   },
   {
    "name": "Nano-Banana-3-API",
@@ -2818,7 +2785,7 @@
    "owner": "Anil-matcha",
    "owner_avatar": "https://avatars.githubusercontent.com/u/4326215?v=4",
    "stars": 422,
-   "forks": 71,
+   "forks": 72,
    "open_issues": 0,
    "language": "Python",
    "license": "MIT",
@@ -2849,7 +2816,7 @@
    ],
    "category": "Editing & Control",
    "momentum": 59,
-   "rank": 87
+   "rank": 86
   },
   {
    "name": "dream-textures",
@@ -2858,7 +2825,7 @@
    "url": "https://github.com/carson-katri/dream-textures",
    "owner": "carson-katri",
    "owner_avatar": "https://avatars.githubusercontent.com/u/13581484?v=4",
-   "stars": 8299,
+   "stars": 8300,
    "forks": 440,
    "open_issues": 15,
    "language": "Python",
@@ -2875,6 +2842,30 @@
    ],
    "category": "Image Models",
    "momentum": 58,
+   "rank": 87
+  },
+  {
+   "name": "Meissonic",
+   "full_name": "viiika/Meissonic",
+   "slug": "viiika-meissonic",
+   "url": "https://github.com/viiika/Meissonic",
+   "owner": "viiika",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/39821659?v=4",
+   "stars": 348,
+   "forks": 11,
+   "open_issues": 3,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-04T07:53:52Z",
+   "created_at": "2024-10-13T17:35:53Z",
+   "description": "[ICLR 2025] Official Implementation of Meissonic: Revitalizing Masked Generative Transformers for Efficient High-Resolution Text-to-Image Synthesis",
+   "topics": [
+    "image-to-image",
+    "non-autoregressive-transformers",
+    "text-to-image"
+   ],
+   "category": "Image Models",
+   "momentum": 57,
    "rank": 88
   },
   {
@@ -2903,32 +2894,8 @@
     "pytorch"
    ],
    "category": "Image Models",
-   "momentum": 58,
-   "rank": 89
-  },
-  {
-   "name": "Meissonic",
-   "full_name": "viiika/Meissonic",
-   "slug": "viiika-meissonic",
-   "url": "https://github.com/viiika/Meissonic",
-   "owner": "viiika",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/39821659?v=4",
-   "stars": 348,
-   "forks": 11,
-   "open_issues": 3,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-04T07:53:52Z",
-   "created_at": "2024-10-13T17:35:53Z",
-   "description": "[ICLR 2025] Official Implementation of Meissonic: Revitalizing Masked Generative Transformers for Efficient High-Resolution Text-to-Image Synthesis",
-   "topics": [
-    "image-to-image",
-    "non-autoregressive-transformers",
-    "text-to-image"
-   ],
-   "category": "Image Models",
    "momentum": 57,
-   "rank": 90
+   "rank": 89
   },
   {
    "name": "FIBO",
@@ -2964,7 +2931,7 @@
    ],
    "category": "Image Models",
    "momentum": 56,
-   "rank": 91
+   "rank": 90
   },
   {
    "name": "stable-diffusion-webui",
@@ -2973,8 +2940,8 @@
    "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
    "owner": "AUTOMATIC1111",
    "owner_avatar": "https://avatars.githubusercontent.com/u/20920490?v=4",
-   "stars": 165423,
-   "forks": 30937,
+   "stars": 165435,
+   "forks": 30791,
    "open_issues": 2511,
    "language": "Python",
    "license": "AGPL-3.0",
@@ -3001,7 +2968,7 @@
    ],
    "category": "WebUIs & Apps",
    "momentum": 55,
-   "rank": 92
+   "rank": 91
   },
   {
    "name": "ComfyUI-Copilot",
@@ -3035,7 +3002,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 55,
-   "rank": 93
+   "rank": 92
   },
   {
    "name": "Qwen-Image-Edit-2511-LoRAs-Fast-Lazy-Load",
@@ -3070,7 +3037,7 @@
    ],
    "category": "Diffusion Frameworks",
    "momentum": 54,
-   "rank": 94
+   "rank": 93
   },
   {
    "name": "nunchaku",
@@ -3080,7 +3047,7 @@
    "owner": "nunchux-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/220671840?v=4",
    "stars": 3971,
-   "forks": 292,
+   "forks": 293,
    "open_issues": 32,
    "language": "Python",
    "license": "Apache-2.0",
@@ -3100,7 +3067,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 53,
-   "rank": 95
+   "rank": 94
   },
   {
    "name": "paperbanana",
@@ -3109,7 +3076,7 @@
    "url": "https://github.com/llmsresearch/paperbanana",
    "owner": "llmsresearch",
    "owner_avatar": "https://avatars.githubusercontent.com/u/171461560?v=4",
-   "stars": 2531,
+   "stars": 2532,
    "forks": 343,
    "open_issues": 13,
    "language": "Python",
@@ -3141,7 +3108,7 @@
    ],
    "category": "Image Models",
    "momentum": 53,
-   "rank": 96
+   "rank": 95
   },
   {
    "name": "prettymaps",
@@ -3169,7 +3136,7 @@
    ],
    "category": "Image Models",
    "momentum": 52,
-   "rank": 97
+   "rank": 96
   },
   {
    "name": "stable-diffusion",
@@ -3178,9 +3145,9 @@
    "url": "https://github.com/CompVis/stable-diffusion",
    "owner": "CompVis",
    "owner_avatar": "https://avatars.githubusercontent.com/u/30233788?v=4",
-   "stars": 73626,
-   "forks": 10593,
-   "open_issues": 619,
+   "stars": 73625,
+   "forks": 10594,
+   "open_issues": 620,
    "language": "Jupyter Notebook",
    "license": "NOASSERTION",
    "pushed_at": "2024-06-18T01:53:49Z",
@@ -3189,7 +3156,7 @@
    "topics": [],
    "category": "Image Models",
    "momentum": 51,
-   "rank": 98
+   "rank": 97
   },
   {
    "name": "PersonaLive",
@@ -3198,7 +3165,7 @@
    "url": "https://github.com/GVCLab/PersonaLive",
    "owner": "GVCLab",
    "owner_avatar": "https://avatars.githubusercontent.com/u/180195227?v=4",
-   "stars": 4325,
+   "stars": 4327,
    "forks": 648,
    "open_issues": 35,
    "language": "Python",
@@ -3214,7 +3181,7 @@
    ],
    "category": "Video Generation",
    "momentum": 51,
-   "rank": 99
+   "rank": 98
   },
   {
    "name": "ComfyUI-nunchaku",
@@ -3241,7 +3208,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 51,
-   "rank": 100
+   "rank": 99
   },
   {
    "name": "PromptEnhancer",
@@ -3271,7 +3238,7 @@
    ],
    "category": "Editing & Control",
    "momentum": 49,
-   "rank": 101
+   "rank": 100
   },
   {
    "name": "ControlNet",
@@ -3280,9 +3247,9 @@
    "url": "https://github.com/lllyasviel/ControlNet",
    "owner": "lllyasviel",
    "owner_avatar": "https://avatars.githubusercontent.com/u/19834515?v=4",
-   "stars": 34176,
+   "stars": 34178,
    "forks": 3005,
-   "open_issues": 461,
+   "open_issues": 462,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2024-02-25T09:49:39Z",
@@ -3291,7 +3258,7 @@
    "topics": [],
    "category": "Editing & Control",
    "momentum": 48,
-   "rank": 102
+   "rank": 101
   },
   {
    "name": "Pixelle-Video",
@@ -3300,8 +3267,8 @@
    "url": "https://github.com/ATH-MaaS/Pixelle-Video",
    "owner": "ATH-MaaS",
    "owner_avatar": "https://avatars.githubusercontent.com/u/172576026?v=4",
-   "stars": 30868,
-   "forks": 4468,
+   "stars": 30879,
+   "forks": 4469,
    "open_issues": 175,
    "language": "Python",
    "license": "Apache-2.0",
@@ -3317,7 +3284,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 47,
-   "rank": 103
+   "rank": 102
   },
   {
    "name": "pytorch-CycleGAN-and-pix2pix",
@@ -3327,7 +3294,7 @@
    "owner": "junyanz",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1924757?v=4",
    "stars": 25290,
-   "forks": 6542,
+   "forks": 6541,
    "open_issues": 589,
    "language": "Python",
    "license": "NOASSERTION",
@@ -3349,7 +3316,7 @@
    ],
    "category": "Image Models",
    "momentum": 46,
-   "rank": 104
+   "rank": 103
   },
   {
    "name": "IOPaint",
@@ -3359,7 +3326,7 @@
    "owner": "Sanster",
    "owner_avatar": "https://avatars.githubusercontent.com/u/3998421?v=4",
    "stars": 23281,
-   "forks": 2592,
+   "forks": 2591,
    "open_issues": 76,
    "language": "Python",
    "license": "Apache-2.0",
@@ -3377,7 +3344,7 @@
    ],
    "category": "Editing & Control",
    "momentum": 46,
-   "rank": 105
+   "rank": 104
   },
   {
    "name": "VBench",
@@ -3406,7 +3373,7 @@
    ],
    "category": "Video Generation",
    "momentum": 46,
-   "rank": 106
+   "rank": 105
   },
   {
    "name": "LivePortrait",
@@ -3415,8 +3382,8 @@
    "url": "https://github.com/KlingAIResearch/LivePortrait",
    "owner": "KlingAIResearch",
    "owner_avatar": "https://avatars.githubusercontent.com/u/168244549?v=4",
-   "stars": 19735,
-   "forks": 2067,
+   "stars": 19746,
+   "forks": 2068,
    "open_issues": 297,
    "language": "Python",
    "license": "NOASSERTION",
@@ -3431,7 +3398,7 @@
    ],
    "category": "Video Generation",
    "momentum": 45,
-   "rank": 107
+   "rank": 106
   },
   {
    "name": "Duix-Avatar",
@@ -3440,8 +3407,8 @@
    "url": "https://github.com/duixcom/Duix-Avatar",
    "owner": "duixcom",
    "owner_avatar": "https://avatars.githubusercontent.com/u/170155462?v=4",
-   "stars": 16770,
-   "forks": 2874,
+   "stars": 16781,
+   "forks": 2876,
    "open_issues": 427,
    "language": "C",
    "license": "NOASSERTION",
@@ -3460,7 +3427,7 @@
    ],
    "category": "Video Generation",
    "momentum": 45,
-   "rank": 108
+   "rank": 107
   },
   {
    "name": "stable-diffusion-webui-colab",
@@ -3469,8 +3436,8 @@
    "url": "https://github.com/camenduru/stable-diffusion-webui-colab",
    "owner": "camenduru",
    "owner_avatar": "https://avatars.githubusercontent.com/u/54370274?v=4",
-   "stars": 15875,
-   "forks": 2595,
+   "stars": 15876,
+   "forks": 2596,
    "open_issues": 37,
    "language": "Jupyter Notebook",
    "license": "Unlicense",
@@ -3500,7 +3467,7 @@
    ],
    "category": "WebUIs & Apps",
    "momentum": 44,
-   "rank": 109
+   "rank": 108
   },
   {
    "name": "Hunyuan3D-2",
@@ -3509,8 +3476,8 @@
    "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2",
    "owner": "Tencent-Hunyuan",
    "owner_avatar": "https://avatars.githubusercontent.com/u/210980732?v=4",
-   "stars": 15765,
-   "forks": 1654,
+   "stars": 15783,
+   "forks": 1655,
    "open_issues": 256,
    "language": "Python",
    "license": "NOASSERTION",
@@ -3531,7 +3498,7 @@
    ],
    "category": "Image Models",
    "momentum": 44,
-   "rank": 110
+   "rank": 109
   },
   {
    "name": "latent-diffusion",
@@ -3540,9 +3507,9 @@
    "url": "https://github.com/CompVis/latent-diffusion",
    "owner": "CompVis",
    "owner_avatar": "https://avatars.githubusercontent.com/u/30233788?v=4",
-   "stars": 14194,
-   "forks": 1724,
-   "open_issues": 295,
+   "stars": 14193,
+   "forks": 1725,
+   "open_issues": 296,
    "language": "Jupyter Notebook",
    "license": "MIT",
    "pushed_at": "2024-02-29T05:29:47Z",
@@ -3551,7 +3518,7 @@
    "topics": [],
    "category": "Diffusion Frameworks",
    "momentum": 44,
-   "rank": 111
+   "rank": 110
   },
   {
    "name": "diffusionbee-stable-diffusion-ui",
@@ -3560,7 +3527,7 @@
    "url": "https://github.com/divamgupta/diffusionbee-stable-diffusion-ui",
    "owner": "divamgupta",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1890549?v=4",
-   "stars": 13595,
+   "stars": 13594,
    "forks": 727,
    "open_issues": 400,
    "language": "JavaScript",
@@ -3575,7 +3542,7 @@
    ],
    "category": "Image Models",
    "momentum": 44,
-   "rank": 112
+   "rank": 111
   },
   {
    "name": "JoyAI-Image",
@@ -3595,7 +3562,7 @@
    "topics": [],
    "category": "Editing & Control",
    "momentum": 44,
-   "rank": 113
+   "rank": 112
   },
   {
    "name": "kage",
@@ -3604,7 +3571,7 @@
    "url": "https://github.com/MengTo/kage",
    "owner": "MengTo",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1065452?v=4",
-   "stars": 1824,
+   "stars": 1826,
    "forks": 319,
    "open_issues": 1,
    "language": "HTML",
@@ -3622,7 +3589,7 @@
    ],
    "category": "Image Models",
    "momentum": 44,
-   "rank": 114
+   "rank": 113
   },
   {
    "name": "ml-mdm",
@@ -3648,7 +3615,7 @@
    ],
    "category": "Image Models",
    "momentum": 44,
-   "rank": 115
+   "rank": 114
   },
   {
    "name": "ComfyUI-MiniMax-H3-Image-Studio",
@@ -3657,7 +3624,7 @@
    "url": "https://github.com/astropuzzo/ComfyUI-MiniMax-H3-Image-Studio",
    "owner": "astropuzzo",
    "owner_avatar": "https://avatars.githubusercontent.com/u/302427893?v=4",
-   "stars": 231,
+   "stars": 232,
    "forks": 15,
    "open_issues": 5,
    "language": "Python",
@@ -3677,7 +3644,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 44,
-   "rank": 116
+   "rank": 115
   },
   {
    "name": "theatre",
@@ -3686,8 +3653,8 @@
    "url": "https://github.com/theatre-js/theatre",
    "owner": "theatre-js",
    "owner_avatar": "https://avatars.githubusercontent.com/u/43993577?v=4",
-   "stars": 13303,
-   "forks": 547,
+   "stars": 13307,
+   "forks": 548,
    "open_issues": 141,
    "language": "TypeScript",
    "license": "Apache-2.0",
@@ -3704,7 +3671,7 @@
    ],
    "category": "Image Models",
    "momentum": 43,
-   "rank": 117
+   "rank": 116
   },
   {
    "name": "CogVideo",
@@ -3713,9 +3680,9 @@
    "url": "https://github.com/zai-org/CogVideo",
    "owner": "zai-org",
    "owner_avatar": "https://avatars.githubusercontent.com/u/223098841?v=4",
-   "stars": 13256,
-   "forks": 1407,
-   "open_issues": 118,
+   "stars": 13258,
+   "forks": 1408,
+   "open_issues": 119,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2025-11-04T11:19:04Z",
@@ -3731,7 +3698,7 @@
    ],
    "category": "Video Generation",
    "momentum": 43,
-   "rank": 118
+   "rank": 117
   },
   {
    "name": "CycleGAN",
@@ -3763,7 +3730,7 @@
    ],
    "category": "Image Models",
    "momentum": 43,
-   "rank": 119
+   "rank": 118
   },
   {
    "name": "DALLE2-pytorch",
@@ -3787,7 +3754,7 @@
    ],
    "category": "Image Models",
    "momentum": 43,
-   "rank": 120
+   "rank": 119
   },
   {
    "name": "magic-animate",
@@ -3807,7 +3774,7 @@
    "topics": [],
    "category": "Image Models",
    "momentum": 43,
-   "rank": 121
+   "rank": 120
   },
   {
    "name": "lingbot-world",
@@ -3816,8 +3783,8 @@
    "url": "https://github.com/Robbyant/lingbot-world",
    "owner": "Robbyant",
    "owner_avatar": "https://avatars.githubusercontent.com/u/212647524?v=4",
-   "stars": 4607,
-   "forks": 415,
+   "stars": 4608,
+   "forks": 416,
    "open_issues": 42,
    "language": "Python",
    "license": "Apache-2.0",
@@ -3833,7 +3800,7 @@
    ],
    "category": "Video Generation",
    "momentum": 43,
-   "rank": 122
+   "rank": 121
   },
   {
    "name": "paper2gui",
@@ -3870,7 +3837,7 @@
    ],
    "category": "Image Models",
    "momentum": 42,
-   "rank": 123
+   "rank": 122
   },
   {
    "name": "pix2pix",
@@ -3879,7 +3846,7 @@
    "url": "https://github.com/phillipi/pix2pix",
    "owner": "phillipi",
    "owner_avatar": "https://avatars.githubusercontent.com/u/813142?v=4",
-   "stars": 10667,
+   "stars": 10666,
    "forks": 1725,
    "open_issues": 93,
    "language": "Lua",
@@ -3901,7 +3868,7 @@
    ],
    "category": "Image Models",
    "momentum": 42,
-   "rank": 124
+   "rank": 123
   },
   {
    "name": "neural-doodle",
@@ -3927,7 +3894,7 @@
    ],
    "category": "Editing & Control",
    "momentum": 42,
-   "rank": 125
+   "rank": 124
   },
   {
    "name": "StableStudio",
@@ -3936,7 +3903,7 @@
    "url": "https://github.com/Stability-AI/StableStudio",
    "owner": "Stability-AI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/100950301?v=4",
-   "stars": 9025,
+   "stars": 9024,
    "forks": 913,
    "open_issues": 62,
    "language": "TypeScript",
@@ -3952,7 +3919,7 @@
    ],
    "category": "Image Models",
    "momentum": 42,
-   "rank": 126
+   "rank": 125
   },
   {
    "name": "stable-dreamfusion",
@@ -3979,7 +3946,7 @@
    ],
    "category": "Image Models",
    "momentum": 42,
-   "rank": 127
+   "rank": 126
   },
   {
    "name": "VAR",
@@ -4012,7 +3979,7 @@
    ],
    "category": "Image Models",
    "momentum": 42,
-   "rank": 128
+   "rank": 127
   },
   {
    "name": "ASCII-generator",
@@ -4042,7 +4009,7 @@
    ],
    "category": "Image Models",
    "momentum": 41,
-   "rank": 129
+   "rank": 128
   },
   {
    "name": "imagen-pytorch",
@@ -4051,7 +4018,7 @@
    "url": "https://github.com/lucidrains/imagen-pytorch",
    "owner": "lucidrains",
    "owner_avatar": "https://avatars.githubusercontent.com/u/108653?v=4",
-   "stars": 8430,
+   "stars": 8431,
    "forks": 788,
    "open_issues": 105,
    "language": "Python",
@@ -4068,7 +4035,7 @@
    ],
    "category": "Video Generation",
    "momentum": 41,
-   "rank": 130
+   "rank": 129
   },
   {
    "name": "PaddleGAN",
@@ -4077,7 +4044,7 @@
    "url": "https://github.com/PaddlePaddle/PaddleGAN",
    "owner": "PaddlePaddle",
    "owner_avatar": "https://avatars.githubusercontent.com/u/23534030?v=4",
-   "stars": 8039,
+   "stars": 8041,
    "forks": 1216,
    "open_issues": 131,
    "language": "Python",
@@ -4107,7 +4074,7 @@
    ],
    "category": "Editing & Control",
    "momentum": 41,
-   "rank": 131
+   "rank": 130
   },
   {
    "name": "ComfyUI-Workflows-ZHO",
@@ -4116,7 +4083,7 @@
    "url": "https://github.com/ZHO-ZHO-ZHO/ComfyUI-Workflows-ZHO",
    "owner": "ZHO-ZHO-ZHO",
    "owner_avatar": "https://avatars.githubusercontent.com/u/140084057?v=4",
-   "stars": 8026,
+   "stars": 8027,
    "forks": 739,
    "open_issues": 9,
    "language": "",
@@ -4130,7 +4097,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 41,
-   "rank": 132
+   "rank": 131
   },
   {
    "name": "fast-stable-diffusion",
@@ -4139,7 +4106,7 @@
    "url": "https://github.com/TheLastBen/fast-stable-diffusion",
    "owner": "TheLastBen",
    "owner_avatar": "https://avatars.githubusercontent.com/u/110583491?v=4",
-   "stars": 7908,
+   "stars": 7907,
    "forks": 1358,
    "open_issues": 1382,
    "language": "Python",
@@ -4162,7 +4129,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 41,
-   "rank": 133
+   "rank": 132
   },
   {
    "name": "Dreambooth-Stable-Diffusion",
@@ -4187,7 +4154,7 @@
    ],
    "category": "Training & Fine-tuning",
    "momentum": 41,
-   "rank": 134
+   "rank": 133
   },
   {
    "name": "EMO",
@@ -4196,7 +4163,7 @@
    "url": "https://github.com/HumanAIGC/EMO",
    "owner": "HumanAIGC",
    "owner_avatar": "https://avatars.githubusercontent.com/u/151895533?v=4",
-   "stars": 7564,
+   "stars": 7565,
    "forks": 920,
    "open_issues": 257,
    "language": "",
@@ -4207,7 +4174,7 @@
    "topics": [],
    "category": "Video Generation",
    "momentum": 41,
-   "rank": 135
+   "rank": 134
   },
   {
    "name": "lora",
@@ -4233,7 +4200,7 @@
    ],
    "category": "Training & Fine-tuning",
    "momentum": 41,
-   "rank": 136
+   "rank": 135
   },
   {
    "name": "mmagic",
@@ -4242,7 +4209,7 @@
    "url": "https://github.com/open-mmlab/mmagic",
    "owner": "open-mmlab",
    "owner_avatar": "https://avatars.githubusercontent.com/u/10245193?v=4",
-   "stars": 7485,
+   "stars": 7486,
    "forks": 1095,
    "open_issues": 70,
    "language": "Jupyter Notebook",
@@ -4273,7 +4240,7 @@
    ],
    "category": "Editing & Control",
    "momentum": 41,
-   "rank": 137
+   "rank": 136
   },
   {
    "name": "Auto-Photoshop-StableDiffusion-Plugin",
@@ -4304,7 +4271,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 41,
-   "rank": 138
+   "rank": 137
   },
   {
    "name": "stable-diffusion-webui-docker",
@@ -4330,7 +4297,7 @@
    ],
    "category": "WebUIs & Apps",
    "momentum": 41,
-   "rank": 139
+   "rank": 138
   },
   {
    "name": "jaaz",
@@ -4362,7 +4329,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 40,
-   "rank": 140
+   "rank": 139
   },
   {
    "name": "IP-Adapter",
@@ -4371,7 +4338,7 @@
    "url": "https://github.com/tencent-ailab/IP-Adapter",
    "owner": "tencent-ailab",
    "owner_avatar": "https://avatars.githubusercontent.com/u/54961825?v=4",
-   "stars": 6733,
+   "stars": 6732,
    "forks": 433,
    "open_issues": 301,
    "language": "Jupyter Notebook",
@@ -4382,7 +4349,7 @@
    "topics": [],
    "category": "Editing & Control",
    "momentum": 40,
-   "rank": 141
+   "rank": 140
   },
   {
    "name": "LatentSync",
@@ -4391,8 +4358,8 @@
    "url": "https://github.com/bytedance/LatentSync",
    "owner": "bytedance",
    "owner_avatar": "https://avatars.githubusercontent.com/u/4158466?v=4",
-   "stars": 6395,
-   "forks": 1023,
+   "stars": 6397,
+   "forks": 1024,
    "open_issues": 233,
    "language": "Python",
    "license": "Apache-2.0",
@@ -4408,7 +4375,7 @@
    ],
    "category": "Video Generation",
    "momentum": 40,
-   "rank": 142
+   "rank": 141
   },
   {
    "name": "understand-prompt",
@@ -4417,7 +4384,7 @@
    "url": "https://github.com/phodal/understand-prompt",
    "owner": "phodal",
    "owner_avatar": "https://avatars.githubusercontent.com/u/472311?v=4",
-   "stars": 5729,
+   "stars": 5730,
    "forks": 443,
    "open_issues": 0,
    "language": "Jupyter Notebook",
@@ -4434,7 +4401,7 @@
    ],
    "category": "Image Models",
    "momentum": 40,
-   "rank": 143
+   "rank": 142
   },
   {
    "name": "SUPIR",
@@ -4443,7 +4410,7 @@
    "url": "https://github.com/Fanghua-Yu/SUPIR",
    "owner": "Fanghua-Yu",
    "owner_avatar": "https://avatars.githubusercontent.com/u/73241052?v=4",
-   "stars": 5712,
+   "stars": 5713,
    "forks": 481,
    "open_issues": 118,
    "language": "Python",
@@ -4464,7 +4431,7 @@
    ],
    "category": "Diffusion Frameworks",
    "momentum": 40,
-   "rank": 144
+   "rank": 143
   },
   {
    "name": "DALLE-pytorch",
@@ -4491,7 +4458,7 @@
    ],
    "category": "Image Models",
    "momentum": 40,
-   "rank": 145
+   "rank": 144
   },
   {
    "name": "VideoCrafter",
@@ -4515,7 +4482,7 @@
    ],
    "category": "Video Generation",
    "momentum": 39,
-   "rank": 146
+   "rank": 145
   },
   {
    "name": "multidiffusion-upscaler-for-automatic1111",
@@ -4524,7 +4491,7 @@
    "url": "https://github.com/pkuliyi2015/multidiffusion-upscaler-for-automatic1111",
    "owner": "pkuliyi2015",
    "owner_avatar": "https://avatars.githubusercontent.com/u/59076257?v=4",
-   "stars": 4988,
+   "stars": 4987,
    "forks": 345,
    "open_issues": 125,
    "language": "Python",
@@ -4543,7 +4510,7 @@
    ],
    "category": "WebUIs & Apps",
    "momentum": 39,
-   "rank": 147
+   "rank": 146
   },
   {
    "name": "DragGAN",
@@ -4569,7 +4536,7 @@
    ],
    "category": "Editing & Control",
    "momentum": 39,
-   "rank": 148
+   "rank": 147
   },
   {
    "name": "HunyuanVideo-1.5",
@@ -4578,9 +4545,9 @@
    "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5",
    "owner": "Tencent-Hunyuan",
    "owner_avatar": "https://avatars.githubusercontent.com/u/210980732?v=4",
-   "stars": 4631,
-   "forks": 250,
-   "open_issues": 42,
+   "stars": 4634,
+   "forks": 254,
+   "open_issues": 43,
    "language": "Python",
    "license": "NOASSERTION",
    "pushed_at": "2026-04-10T06:14:59Z",
@@ -4593,7 +4560,7 @@
    ],
    "category": "Video Generation",
    "momentum": 39,
-   "rank": 149
+   "rank": 148
   },
   {
    "name": "Tune-A-Video",
@@ -4613,7 +4580,7 @@
    "topics": [],
    "category": "Video Generation",
    "momentum": 38,
-   "rank": 150
+   "rank": 149
   },
   {
    "name": "OmniGen",
@@ -4623,7 +4590,7 @@
    "owner": "VectorSpaceLab",
    "owner_avatar": "https://avatars.githubusercontent.com/u/180637102?v=4",
    "stars": 4342,
-   "forks": 363,
+   "forks": 364,
    "open_issues": 145,
    "language": "Jupyter Notebook",
    "license": "MIT",
@@ -4640,7 +4607,7 @@
    ],
    "category": "Editing & Control",
    "momentum": 38,
-   "rank": 151
+   "rank": 150
   },
   {
    "name": "deep-daze",
@@ -4668,7 +4635,7 @@
    ],
    "category": "Image Models",
    "momentum": 38,
-   "rank": 152
+   "rank": 151
   },
   {
    "name": "champ",
@@ -4692,7 +4659,7 @@
    ],
    "category": "Video Generation",
    "momentum": 38,
-   "rank": 153
+   "rank": 152
   },
   {
    "name": "Text2Video-Zero",
@@ -4715,7 +4682,7 @@
    ],
    "category": "Video Generation",
    "momentum": 38,
-   "rank": 154
+   "rank": 153
   },
   {
    "name": "motion-diffusion-model",
@@ -4724,7 +4691,7 @@
    "url": "https://github.com/GuyTevet/motion-diffusion-model",
    "owner": "GuyTevet",
    "owner_avatar": "https://avatars.githubusercontent.com/u/24757373?v=4",
-   "stars": 4174,
+   "stars": 4176,
    "forks": 466,
    "open_issues": 69,
    "language": "Python",
@@ -4735,7 +4702,7 @@
    "topics": [],
    "category": "Image Models",
    "momentum": 38,
-   "rank": 155
+   "rank": 154
   },
   {
    "name": "VACE",
@@ -4744,8 +4711,8 @@
    "url": "https://github.com/ali-vilab/VACE",
    "owner": "ali-vilab",
    "owner_avatar": "https://avatars.githubusercontent.com/u/125999365?v=4",
-   "stars": 4092,
-   "forks": 303,
+   "stars": 4094,
+   "forks": 304,
    "open_issues": 61,
    "language": "Python",
    "license": "Apache-2.0",
@@ -4758,7 +4725,7 @@
    ],
    "category": "Video Generation",
    "momentum": 38,
-   "rank": 156
+   "rank": 155
   },
   {
    "name": "ComfyUI-3D-Pack",
@@ -4782,7 +4749,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 38,
-   "rank": 157
+   "rank": 156
   },
   {
    "name": "triangula",
@@ -4814,7 +4781,7 @@
    ],
    "category": "Image Models",
    "momentum": 38,
-   "rank": 158
+   "rank": 157
   },
   {
    "name": "MAGI-1",
@@ -4824,7 +4791,7 @@
    "owner": "SandAI-org",
    "owner_avatar": "https://avatars.githubusercontent.com/u/208222005?v=4",
    "stars": 3843,
-   "forks": 245,
+   "forks": 246,
    "open_issues": 49,
    "language": "Python",
    "license": "Apache-2.0",
@@ -4838,7 +4805,7 @@
    ],
    "category": "Video Generation",
    "momentum": 38,
-   "rank": 159
+   "rank": 158
   },
   {
    "name": "discoart",
@@ -4874,7 +4841,7 @@
    ],
    "category": "Image Models",
    "momentum": 38,
-   "rank": 160
+   "rank": 159
   },
   {
    "name": "web-stable-diffusion",
@@ -4883,7 +4850,7 @@
    "url": "https://github.com/mlc-ai/web-stable-diffusion",
    "owner": "mlc-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/106173866?v=4",
-   "stars": 3723,
+   "stars": 3722,
    "forks": 234,
    "open_issues": 37,
    "language": "Jupyter Notebook",
@@ -4901,7 +4868,7 @@
    ],
    "category": "Image Models",
    "momentum": 38,
-   "rank": 161
+   "rank": 160
   },
   {
    "name": "glide-text2im",
@@ -4921,7 +4888,7 @@
    "topics": [],
    "category": "Image Models",
    "momentum": 38,
-   "rank": 162
+   "rank": 161
   },
   {
    "name": "ArtLine",
@@ -4930,7 +4897,7 @@
    "url": "https://github.com/vijishmadhavan/ArtLine",
    "owner": "vijishmadhavan",
    "owner_avatar": "https://avatars.githubusercontent.com/u/53169213?v=4",
-   "stars": 3635,
+   "stars": 3636,
    "forks": 373,
    "open_issues": 19,
    "language": "Jupyter Notebook",
@@ -4953,7 +4920,7 @@
    ],
    "category": "Training & Fine-tuning",
    "momentum": 38,
-   "rank": 163
+   "rank": 162
   },
   {
    "name": "WebAI2API",
@@ -4963,7 +4930,7 @@
    "owner": "foxhui",
    "owner_avatar": "https://avatars.githubusercontent.com/u/31238038?v=4",
    "stars": 1440,
-   "forks": 359,
+   "forks": 360,
    "open_issues": 44,
    "language": "JavaScript",
    "license": "MIT",
@@ -4982,37 +4949,7 @@
    ],
    "category": "Image Models",
    "momentum": 38,
-   "rank": 164
-  },
-  {
-   "name": "qwen-image-finetune",
-   "full_name": "tsiendragon/qwen-image-finetune",
-   "slug": "tsiendragon-qwen-image-finetune",
-   "url": "https://github.com/tsiendragon/qwen-image-finetune",
-   "owner": "tsiendragon",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/18012912?v=4",
-   "stars": 255,
-   "forks": 27,
-   "open_issues": 16,
-   "language": "Jupyter Notebook",
-   "license": "MIT",
-   "pushed_at": "2026-08-22T14:53:30Z",
-   "created_at": "2025-08-21T13:20:09Z",
-   "description": "Repo for Qwen Image Finetune",
-   "topics": [
-    "diffusion-models",
-    "flux-kontext",
-    "fsdp",
-    "image-edit-model",
-    "image-to-image",
-    "lora",
-    "peft-fine-tuning-llm",
-    "qwen-image-edit",
-    "qwen-image-edit-2509"
-   ],
-   "category": "Diffusion Frameworks",
-   "momentum": 38,
-   "rank": 165
+   "rank": 163
   },
   {
    "name": "min-dalle",
@@ -5037,7 +4974,7 @@
    ],
    "category": "Image Models",
    "momentum": 37,
-   "rank": 166
+   "rank": 164
   },
   {
    "name": "particle-life",
@@ -5067,7 +5004,7 @@
    ],
    "category": "Image Models",
    "momentum": 37,
-   "rank": 167
+   "rank": 165
   },
   {
    "name": "Diffusion-Models-Papers-Survey-Taxonomy",
@@ -5094,7 +5031,7 @@
    ],
    "category": "Video Generation",
    "momentum": 37,
-   "rank": 168
+   "rank": 166
   },
   {
    "name": "ComfyUI-Custom-Scripts",
@@ -5104,7 +5041,7 @@
    "owner": "pythongosssss",
    "owner_avatar": "https://avatars.githubusercontent.com/u/125205205?v=4",
    "stars": 3255,
-   "forks": 286,
+   "forks": 287,
    "open_issues": 209,
    "language": "JavaScript",
    "license": "MIT",
@@ -5116,7 +5053,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 37,
-   "rank": 169
+   "rank": 167
   },
   {
    "name": "Pyramid-Flow",
@@ -5140,7 +5077,7 @@
    ],
    "category": "Video Generation",
    "momentum": 37,
-   "rank": 170
+   "rank": 168
   },
   {
    "name": "VGen",
@@ -5163,7 +5100,7 @@
    ],
    "category": "Video Generation",
    "momentum": 37,
-   "rank": 171
+   "rank": 169
   },
   {
    "name": "DreamCraft3D",
@@ -5172,8 +5109,8 @@
    "url": "https://github.com/deepseek-ai/DreamCraft3D",
    "owner": "deepseek-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/148330874?v=4",
-   "stars": 3042,
-   "forks": 361,
+   "stars": 3043,
+   "forks": 362,
    "open_issues": 35,
    "language": "Python",
    "license": "MIT",
@@ -5190,7 +5127,7 @@
    ],
    "category": "Image Models",
    "momentum": 37,
-   "rank": 172
+   "rank": 170
   },
   {
    "name": "Rerender_A_Video",
@@ -5199,7 +5136,7 @@
    "url": "https://github.com/williamyang1991/Rerender_A_Video",
    "owner": "williamyang1991",
    "owner_avatar": "https://avatars.githubusercontent.com/u/18130694?v=4",
-   "stars": 2999,
+   "stars": 3000,
    "forks": 194,
    "open_issues": 54,
    "language": "Jupyter Notebook",
@@ -5214,7 +5151,7 @@
    ],
    "category": "Editing & Control",
    "momentum": 37,
-   "rank": 173
+   "rank": 171
   },
   {
    "name": "desktop",
@@ -5237,7 +5174,37 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 37,
-   "rank": 174
+   "rank": 172
+  },
+  {
+   "name": "qwen-image-finetune",
+   "full_name": "tsiendragon/qwen-image-finetune",
+   "slug": "tsiendragon-qwen-image-finetune",
+   "url": "https://github.com/tsiendragon/qwen-image-finetune",
+   "owner": "tsiendragon",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/18012912?v=4",
+   "stars": 255,
+   "forks": 27,
+   "open_issues": 16,
+   "language": "Jupyter Notebook",
+   "license": "MIT",
+   "pushed_at": "2026-08-22T14:53:30Z",
+   "created_at": "2025-08-21T13:20:09Z",
+   "description": "Repo for Qwen Image Finetune",
+   "topics": [
+    "diffusion-models",
+    "flux-kontext",
+    "fsdp",
+    "image-edit-model",
+    "image-to-image",
+    "lora",
+    "peft-fine-tuning-llm",
+    "qwen-image-edit",
+    "qwen-image-edit-2509"
+   ],
+   "category": "Diffusion Frameworks",
+   "momentum": 37,
+   "rank": 173
   },
   {
    "name": "dalle-flow",
@@ -5268,7 +5235,7 @@
    ],
    "category": "Image Models",
    "momentum": 36,
-   "rank": 175
+   "rank": 174
   },
   {
    "name": "Kandinsky-2",
@@ -5298,7 +5265,7 @@
    ],
    "category": "Diffusion Frameworks",
    "momentum": 36,
-   "rank": 176
+   "rank": 175
   },
   {
    "name": "dalle-playground",
@@ -5330,7 +5297,7 @@
    ],
    "category": "WebUIs & Apps",
    "momentum": 36,
-   "rank": 177
+   "rank": 176
   },
   {
    "name": "MimicMotion",
@@ -5353,7 +5320,7 @@
    ],
    "category": "Video Generation",
    "momentum": 36,
-   "rank": 178
+   "rank": 177
   },
   {
    "name": "InfiniteYou",
@@ -5388,7 +5355,7 @@
    ],
    "category": "Diffusion Frameworks",
    "momentum": 36,
-   "rank": 179
+   "rank": 178
   },
   {
    "name": "VQGAN-CLIP",
@@ -5397,7 +5364,7 @@
    "url": "https://github.com/nerdyrodent/VQGAN-CLIP",
    "owner": "nerdyrodent",
    "owner_avatar": "https://avatars.githubusercontent.com/u/74688049?v=4",
-   "stars": 2642,
+   "stars": 2641,
    "forks": 407,
    "open_issues": 25,
    "language": "Python",
@@ -5411,7 +5378,7 @@
    ],
    "category": "Image Models",
    "momentum": 36,
-   "rank": 180
+   "rank": 179
   },
   {
    "name": "big-sleep",
@@ -5437,7 +5404,7 @@
    ],
    "category": "Image Models",
    "momentum": 36,
-   "rank": 181
+   "rank": 180
   },
   {
    "name": "img2img-turbo",
@@ -5463,7 +5430,7 @@
    ],
    "category": "Editing & Control",
    "momentum": 36,
-   "rank": 182
+   "rank": 181
   },
   {
    "name": "AIGODLIKE-ComfyUI-Translation",
@@ -5472,7 +5439,7 @@
    "url": "https://github.com/AIGODLIKE/AIGODLIKE-ComfyUI-Translation",
    "owner": "AIGODLIKE",
    "owner_avatar": "https://avatars.githubusercontent.com/u/124877023?v=4",
-   "stars": 2469,
+   "stars": 2468,
    "forks": 168,
    "open_issues": 27,
    "language": "JavaScript",
@@ -5486,7 +5453,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 36,
-   "rank": 183
+   "rank": 182
   },
   {
    "name": "stability-sdk",
@@ -5512,7 +5479,7 @@
    ],
    "category": "Image Models",
    "momentum": 36,
-   "rank": 184
+   "rank": 183
   },
   {
    "name": "ComfyUI-to-Python-Extension",
@@ -5539,7 +5506,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 36,
-   "rank": 185
+   "rank": 184
   },
   {
    "name": "comflowyspace",
@@ -5563,7 +5530,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 36,
-   "rank": 186
+   "rank": 185
   },
   {
    "name": "RePaint",
@@ -5587,7 +5554,7 @@
    ],
    "category": "Editing & Control",
    "momentum": 35,
-   "rank": 187
+   "rank": 186
   },
   {
    "name": "Lumina-T2X",
@@ -5616,7 +5583,7 @@
    ],
    "category": "Image Models",
    "momentum": 35,
-   "rank": 188
+   "rank": 187
   },
   {
    "name": "diamond",
@@ -5625,7 +5592,7 @@
    "url": "https://github.com/eloialonso/diamond",
    "owner": "eloialonso",
    "owner_avatar": "https://avatars.githubusercontent.com/u/32040353?v=4",
-   "stars": 2139,
+   "stars": 2140,
    "forks": 171,
    "open_issues": 12,
    "language": "Python",
@@ -5645,7 +5612,7 @@
    ],
    "category": "Image Models",
    "momentum": 35,
-   "rank": 189
+   "rank": 188
   },
   {
    "name": "score_sde_pytorch",
@@ -5675,7 +5642,7 @@
    ],
    "category": "Image Models",
    "momentum": 35,
-   "rank": 190
+   "rank": 189
   },
   {
    "name": "AIComicBuilder",
@@ -5684,7 +5651,7 @@
    "url": "https://github.com/LingyiChen-AI/AIComicBuilder",
    "owner": "LingyiChen-AI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/44161003?v=4",
-   "stars": 2012,
+   "stars": 2013,
    "forks": 338,
    "open_issues": 15,
    "language": "TypeScript",
@@ -5706,7 +5673,7 @@
    ],
    "category": "Video Generation",
    "momentum": 35,
-   "rank": 191
+   "rank": 190
   },
   {
    "name": "art-DCGAN",
@@ -5715,7 +5682,7 @@
    "url": "https://github.com/robbiebarrat/art-DCGAN",
    "owner": "robbiebarrat",
    "owner_avatar": "https://avatars.githubusercontent.com/u/11282440?v=4",
-   "stars": 2006,
+   "stars": 2007,
    "forks": 327,
    "open_issues": 18,
    "language": "Lua",
@@ -5731,7 +5698,7 @@
    ],
    "category": "Image Models",
    "momentum": 35,
-   "rank": 192
+   "rank": 191
   },
   {
    "name": "make-a-video-pytorch",
@@ -5757,7 +5724,7 @@
    ],
    "category": "Video Generation",
    "momentum": 35,
-   "rank": 193
+   "rank": 192
   },
   {
    "name": "onediff",
@@ -5795,7 +5762,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 35,
-   "rank": 194
+   "rank": 193
   },
   {
    "name": "carefree-creator",
@@ -5827,7 +5794,7 @@
    ],
    "category": "Editing & Control",
    "momentum": 35,
-   "rank": 195
+   "rank": 194
   },
   {
    "name": "Make-It-3D",
@@ -5855,7 +5822,7 @@
    ],
    "category": "Image Models",
    "momentum": 35,
-   "rank": 196
+   "rank": 195
   },
   {
    "name": "ComfyUI_UltimateSDUpscale",
@@ -5878,7 +5845,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 35,
-   "rank": 197
+   "rank": 196
   },
   {
    "name": "RPG-DiffusionMaster",
@@ -5903,7 +5870,7 @@
    ],
    "category": "Editing & Control",
    "momentum": 34,
-   "rank": 198
+   "rank": 197
   },
   {
    "name": "CogView",
@@ -5928,7 +5895,7 @@
    ],
    "category": "Image Models",
    "momentum": 34,
-   "rank": 199
+   "rank": 198
   },
   {
    "name": "BrushNet",
@@ -5955,7 +5922,7 @@
    ],
    "category": "Editing & Control",
    "momentum": 34,
-   "rank": 200
+   "rank": 199
   },
   {
    "name": "TokenFlow",
@@ -5982,7 +5949,7 @@
    ],
    "category": "Video Generation",
    "momentum": 34,
-   "rank": 201
+   "rank": 200
   },
   {
    "name": "ru-dalle",
@@ -6012,7 +5979,7 @@
    ],
    "category": "Image Models",
    "momentum": 34,
-   "rank": 202
+   "rank": 201
   },
   {
    "name": "ComfyUI-BlenderAI-node",
@@ -6036,7 +6003,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 34,
-   "rank": 203
+   "rank": 202
   },
   {
    "name": "Infinity",
@@ -6066,7 +6033,7 @@
    ],
    "category": "Image Models",
    "momentum": 34,
-   "rank": 204
+   "rank": 203
   },
   {
    "name": "weird",
@@ -6098,7 +6065,7 @@
    ],
    "category": "Image Models",
    "momentum": 34,
-   "rank": 205
+   "rank": 204
   },
   {
    "name": "piq",
@@ -6138,7 +6105,7 @@
    ],
    "category": "Image Models",
    "momentum": 34,
-   "rank": 206
+   "rank": 205
   },
   {
    "name": "AdaIN-style",
@@ -6164,7 +6131,7 @@
    ],
    "category": "Image Models",
    "momentum": 34,
-   "rank": 207
+   "rank": 206
   },
   {
    "name": "EveryoneNobel",
@@ -6173,7 +6140,7 @@
    "url": "https://github.com/16131zzzzzzzz/EveryoneNobel",
    "owner": "16131zzzzzzzz",
    "owner_avatar": "https://avatars.githubusercontent.com/u/29753883?v=4",
-   "stars": 1543,
+   "stars": 1544,
    "forks": 99,
    "open_issues": 4,
    "language": "Python",
@@ -6187,7 +6154,7 @@
    ],
    "category": "ComfyUI & Nodes",
    "momentum": 34,
-   "rank": 208
+   "rank": 207
   },
   {
    "name": "Phantom",
@@ -6196,7 +6163,7 @@
    "url": "https://github.com/Phantom-video/Phantom",
    "owner": "Phantom-video",
    "owner_avatar": "https://avatars.githubusercontent.com/u/198594796?v=4",
-   "stars": 1537,
+   "stars": 1538,
    "forks": 102,
    "open_issues": 41,
    "language": "Python",
@@ -6212,7 +6179,7 @@
    ],
    "category": "Video Generation",
    "momentum": 34,
-   "rank": 209
+   "rank": 208
   },
   {
    "name": "text-to-video-synthesis-colab",
@@ -6238,7 +6205,7 @@
    ],
    "category": "Video Generation",
    "momentum": 34,
-   "rank": 210
+   "rank": 209
   },
   {
    "name": "STAR",
@@ -6258,7 +6225,7 @@
    "topics": [],
    "category": "Video Generation",
    "momentum": 34,
-   "rank": 211
+   "rank": 210
   },
   {
    "name": "DungeonTemplateLibrary",
@@ -6299,7 +6266,7 @@
    ],
    "category": "Image Models",
    "momentum": 33,
-   "rank": 212
+   "rank": 211
   },
   {
    "name": "FollowYourPose",
@@ -6325,7 +6292,7 @@
    ],
    "category": "Video Generation",
    "momentum": 33,
-   "rank": 213
+   "rank": 212
   },
   {
    "name": "sd-webui-inpaint-anything",
@@ -6366,7 +6333,7 @@
    ],
    "category": "WebUIs & Apps",
    "momentum": 33,
-   "rank": 214
+   "rank": 213
   },
   {
    "name": "geopattern",
@@ -6394,7 +6361,7 @@
    ],
    "category": "Image Models",
    "momentum": 33,
-   "rank": 215
+   "rank": 214
   },
   {
    "name": "arbitrary-image-stylization-tfjs",
@@ -6403,8 +6370,8 @@
    "url": "https://github.com/reiinakano/arbitrary-image-stylization-tfjs",
    "owner": "reiinakano",
    "owner_avatar": "https://avatars.githubusercontent.com/u/18363734?v=4",
-   "stars": 1204,
-   "forks": 212,
+   "stars": 1205,
+   "forks": 211,
    "open_issues": 22,
    "language": "JavaScript",
    "license": "Apache-2.0",
@@ -6422,7 +6389,7 @@
    ],
    "category": "Image Models",
    "momentum": 32,
-   "rank": 216
+   "rank": 215
   },
   {
    "name": "curv",
@@ -6452,7 +6419,7 @@
    ],
    "category": "Image Models",
    "momentum": 32,
-   "rank": 217
+   "rank": 216
   },
   {
    "name": "Show-1",
@@ -6472,7 +6439,7 @@
    "topics": [],
    "category": "Diffusion Frameworks",
    "momentum": 32,
-   "rank": 218
+   "rank": 217
   },
   {
    "name": "Allegro",
@@ -6492,7 +6459,7 @@
    "topics": [],
    "category": "Video Generation",
    "momentum": 32,
-   "rank": 219
+   "rank": 218
   },
   {
    "name": "image-to-image-papers",
@@ -6523,7 +6490,7 @@
    ],
    "category": "Collections",
    "momentum": 32,
-   "rank": 220
+   "rank": 219
   },
   {
    "name": "text2room",
@@ -6548,7 +6515,7 @@
    ],
    "category": "Image Models",
    "momentum": 32,
-   "rank": 221
+   "rank": 220
   },
   {
    "name": "MotionDirector",
@@ -6575,7 +6542,7 @@
    ],
    "category": "Video Generation",
    "momentum": 32,
-   "rank": 222
+   "rank": 221
   },
   {
    "name": "jimeng-api",
@@ -6584,8 +6551,8 @@
    "url": "https://github.com/iptag/jimeng-api",
    "owner": "iptag",
    "owner_avatar": "https://avatars.githubusercontent.com/u/36069159?v=4",
-   "stars": 1043,
-   "forks": 326,
+   "stars": 1042,
+   "forks": 325,
    "open_issues": 32,
    "language": "TypeScript",
    "license": "GPL-3.0",
@@ -6602,7 +6569,7 @@
    ],
    "category": "Image Models",
    "momentum": 32,
-   "rank": 223
+   "rank": 222
   },
   {
    "name": "Waver",
@@ -6622,7 +6589,7 @@
    "topics": [],
    "category": "Video Generation",
    "momentum": 31,
-   "rank": 224
+   "rank": 223
   },
   {
    "name": "ODISE",
@@ -6656,7 +6623,7 @@
    ],
    "category": "Image Models",
    "momentum": 31,
-   "rank": 225
+   "rank": 224
   },
   {
    "name": "ConsisID",
@@ -6685,7 +6652,7 @@
    ],
    "category": "Video Generation",
    "momentum": 31,
-   "rank": 226
+   "rank": 225
   },
   {
    "name": "ControlVideo",
@@ -6709,7 +6676,7 @@
    ],
    "category": "Video Generation",
    "momentum": 31,
-   "rank": 227
+   "rank": 226
   },
   {
    "name": "fewshot-face-translation-GAN",
@@ -6737,7 +6704,7 @@
    ],
    "category": "Image Models",
    "momentum": 31,
-   "rank": 228
+   "rank": 227
   },
   {
    "name": "phenaki-pytorch",
@@ -6764,7 +6731,7 @@
    ],
    "category": "Video Generation",
    "momentum": 31,
-   "rank": 229
+   "rank": 228
   },
   {
    "name": "aphantasia",
@@ -6788,7 +6755,7 @@
    ],
    "category": "Video Generation",
    "momentum": 31,
-   "rank": 230
+   "rank": 229
   },
   {
    "name": "LuminaBrush",
@@ -6808,7 +6775,7 @@
    "topics": [],
    "category": "Image Models",
    "momentum": 30,
-   "rank": 231
+   "rank": 230
   },
   {
    "name": "Attend-and-Excite",
@@ -6832,7 +6799,7 @@
    ],
    "category": "Image Models",
    "momentum": 30,
-   "rank": 232
+   "rank": 231
   },
   {
    "name": "Prompt-Free-Diffusion",
@@ -6852,7 +6819,7 @@
    "topics": [],
    "category": "Image Models",
    "momentum": 30,
-   "rank": 233
+   "rank": 232
   },
   {
    "name": "long_stable_diffusion",
@@ -6872,7 +6839,7 @@
    "topics": [],
    "category": "Image Models",
    "momentum": 30,
-   "rank": 234
+   "rank": 233
   },
   {
    "name": "HunyuanImage-2.1",
@@ -6882,7 +6849,7 @@
    "owner": "Tencent-Hunyuan",
    "owner_avatar": "https://avatars.githubusercontent.com/u/210980732?v=4",
    "stars": 676,
-   "forks": 56,
+   "forks": 57,
    "open_issues": 15,
    "language": "Python",
    "license": "NOASSERTION",
@@ -6898,7 +6865,7 @@
    ],
    "category": "Image Models",
    "momentum": 30,
-   "rank": 235
+   "rank": 234
   },
   {
    "name": "Uni-ControlNet",
@@ -6918,7 +6885,7 @@
    "topics": [],
    "category": "Editing & Control",
    "momentum": 30,
-   "rank": 236
+   "rank": 235
   },
   {
    "name": "SkyPaint-AI-Diffusion",
@@ -6957,7 +6924,7 @@
    ],
    "category": "Training & Fine-tuning",
    "momentum": 30,
-   "rank": 237
+   "rank": 236
   },
   {
    "name": "mindall-e",
@@ -6977,7 +6944,7 @@
    "topics": [],
    "category": "Image Models",
    "momentum": 30,
-   "rank": 238
+   "rank": 237
   },
   {
    "name": "tidy",
@@ -7012,7 +6979,7 @@
    ],
    "category": "Diffusion Frameworks",
    "momentum": 29,
-   "rank": 239
+   "rank": 238
   },
   {
    "name": "t2v_metrics",
@@ -7035,7 +7002,7 @@
    ],
    "category": "Image Models",
    "momentum": 29,
-   "rank": 240
+   "rank": 239
   },
   {
    "name": "Wuerstchen",
@@ -7060,7 +7027,7 @@
    ],
    "category": "Image Models",
    "momentum": 29,
-   "rank": 241
+   "rank": 240
   },
   {
    "name": "VPD",
@@ -7080,7 +7047,7 @@
    "topics": [],
    "category": "Image Models",
    "momentum": 29,
-   "rank": 242
+   "rank": 241
   },
   {
    "name": "ERNIE-Image",
@@ -7100,7 +7067,7 @@
    "topics": [],
    "category": "Image Models",
    "momentum": 29,
-   "rank": 243
+   "rank": 242
   },
   {
    "name": "LLM-groundedDiffusion",
@@ -7126,7 +7093,7 @@
    ],
    "category": "WebUIs & Apps",
    "momentum": 28,
-   "rank": 244
+   "rank": 243
   },
   {
    "name": "freecontrol",
@@ -7146,7 +7113,7 @@
    "topics": [],
    "category": "Training & Fine-tuning",
    "momentum": 28,
-   "rank": 245
+   "rank": 244
   },
   {
    "name": "InstructCV",
@@ -7173,7 +7140,7 @@
    ],
    "category": "Image Models",
    "momentum": 28,
-   "rank": 246
+   "rank": 245
   },
   {
    "name": "Ovis-U1",
@@ -7197,7 +7164,7 @@
    ],
    "category": "Editing & Control",
    "momentum": 28,
-   "rank": 247
+   "rank": 246
   },
   {
    "name": "Auto1111SDK",
@@ -7238,7 +7205,7 @@
    ],
    "category": "WebUIs & Apps",
    "momentum": 28,
-   "rank": 248
+   "rank": 247
   },
   {
    "name": "DocDiff",
@@ -7275,7 +7242,7 @@
    ],
    "category": "Editing & Control",
    "momentum": 27,
-   "rank": 249
+   "rank": 248
   },
   {
    "name": "CosmicMan",
@@ -7295,7 +7262,7 @@
    "topics": [],
    "category": "Image Models",
    "momentum": 27,
-   "rank": 250
+   "rank": 249
   },
   {
    "name": "ctrlora",
@@ -7320,7 +7287,7 @@
    ],
    "category": "Training & Fine-tuning",
    "momentum": 26,
-   "rank": 251
+   "rank": 250
   },
   {
    "name": "ReSwapper",
@@ -7347,7 +7314,7 @@
    ],
    "category": "Training & Fine-tuning",
    "momentum": 25,
-   "rank": 252
+   "rank": 251
   },
   {
    "name": "Anything2Image",
@@ -7375,7 +7342,7 @@
    ],
    "category": "Image Models",
    "momentum": 24,
-   "rank": 253
+   "rank": 252
   },
   {
    "name": "CoMoGAN",
@@ -7407,7 +7374,7 @@
    ],
    "category": "Image Models",
    "momentum": 24,
-   "rank": 254
+   "rank": 253
   },
   {
    "name": "CAT",
@@ -7436,7 +7403,7 @@
    ],
    "category": "Image Models",
    "momentum": 24,
-   "rank": 255
+   "rank": 254
   },
   {
    "name": "tryoffdiff",
@@ -7468,7 +7435,7 @@
    ],
    "category": "Diffusion Frameworks",
    "momentum": 23,
-   "rank": 256
+   "rank": 255
   },
   {
    "name": "Conffusion",
@@ -7477,7 +7444,7 @@
    "url": "https://github.com/eliahuhorwitz/Conffusion",
    "owner": "eliahuhorwitz",
    "owner_avatar": "https://avatars.githubusercontent.com/u/16562400?v=4",
-   "stars": 142,
+   "stars": 143,
    "forks": 4,
    "open_issues": 0,
    "language": "Python",
@@ -7504,7 +7471,7 @@
    ],
    "category": "Editing & Control",
    "momentum": 23,
-   "rank": 257
+   "rank": 256
   },
   {
    "name": "sem2nerf",
@@ -7535,7 +7502,7 @@
    ],
    "category": "Image Models",
    "momentum": 22,
-   "rank": 258
+   "rank": 257
   }
  ]
 }

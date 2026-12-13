@@ -799,6 +799,29 @@
         }
       ],
       "evidence_sha256": "3a02c6241ac5a1f5143f5f7565e89adff56ab6ba7244a6d57b3592aa8d48da99"
+    },
+    {
+      "slug": "thu-ml-sageattention",
+      "entity": "thu-ml/SageAttention",
+      "canonical_url": "https://diffusion.kymatalabs.com/p/thu-ml-sageattention/",
+      "repository": "https://github.com/thu-ml/SageAttention",
+      "summary": "Publisher description of thu-ml/SageAttention: [ICLR2025, ICML2025, NeurIPS2025 Spotlight] Quantized Attention achieves speedup of 2-5x compared to FlashAttention, without losing end-to-end metrics across language, image, and video models. The saved 2026-12-12 catalog classified it under Video Generation.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Video Generation work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-12T02:19:47.965256+00:00",
+      "reviewed_on": "2026-12-13",
+      "last_successful_source_commit": "8180ea9429134427f0f02c50d001fbc343f5e99b",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-13 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/thu-ml/SageAttention/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "1d5cb654884601e15c7aa6a238bd8bf9121cb524d4c26ebe1d1b0b2b3d9d3748",
+          "blob_sha": "5b232261bd02a0f1863a6e7aee0fd57c850f9055"
+        }
+      ],
+      "evidence_sha256": "1d5cb654884601e15c7aa6a238bd8bf9121cb524d4c26ebe1d1b0b2b3d9d3748"
     }
   ],
   "retirements": [],
