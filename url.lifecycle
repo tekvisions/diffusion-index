@@ -822,6 +822,29 @@
         }
       ],
       "evidence_sha256": "1d5cb654884601e15c7aa6a238bd8bf9121cb524d4c26ebe1d1b0b2b3d9d3748"
+    },
+    {
+      "slug": "16131zzzzzzzz-everyonenobel",
+      "entity": "16131zzzzzzzz/EveryoneNobel",
+      "canonical_url": "https://diffusion.kymatalabs.com/p/16131zzzzzzzz-everyonenobel/",
+      "repository": "https://github.com/16131zzzzzzzz/EveryoneNobel",
+      "summary": "Publisher description of 16131zzzzzzzz/EveryoneNobel: A flexible framework powered by ComfyUI for generating personalized Nobel Prize images. The saved 2026-12-13 catalog classified it under ComfyUI & Nodes.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for ComfyUI & Nodes work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-13T01:01:59.665158+00:00",
+      "reviewed_on": "2026-12-14",
+      "last_successful_source_commit": "1938fc5872e3480e560bc4049cacc24bf0c1dae2",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-14 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/16131zzzzzzzz/EveryoneNobel/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "8571bbaeb6a5ee8dbb9f8fc91b3aea72201fb501e07f6b371aff90486a8edd94",
+          "blob_sha": "22b11b750a1bb451f238508ae70ec5a1edd9cc18"
+        }
+      ],
+      "evidence_sha256": "8571bbaeb6a5ee8dbb9f8fc91b3aea72201fb501e07f6b371aff90486a8edd94"
     }
   ],
   "retirements": [],
