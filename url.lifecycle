@@ -845,6 +845,75 @@
         }
       ],
       "evidence_sha256": "8571bbaeb6a5ee8dbb9f8fc91b3aea72201fb501e07f6b371aff90486a8edd94"
+    },
+    {
+      "slug": "ali-vilab-vace",
+      "entity": "ali-vilab/VACE",
+      "canonical_url": "https://diffusion.kymatalabs.com/p/ali-vilab-vace/",
+      "repository": "https://github.com/ali-vilab/VACE",
+      "summary": "Publisher description of ali-vilab/VACE: [ICCV 2025] Official implementations for paper: VACE: All-in-One Video Creation and Editing. The saved 2026-12-14 catalog classified it under Video Generation.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Video Generation work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-14T00:42:39.676667+00:00",
+      "reviewed_on": "2026-12-15",
+      "last_successful_source_commit": "43ec9cbe6abd7eb76e5797c16b7f1503481d4df4",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-15 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/ali-vilab/VACE/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "15844abba9a2c16f35378667e36b6f306154638f131d71519d570b9305da65e7",
+          "blob_sha": "0da89e00e6018b53e22aa1a9c5ed5fcd93feb5aa"
+        }
+      ],
+      "evidence_sha256": "15844abba9a2c16f35378667e36b6f306154638f131d71519d570b9305da65e7"
+    },
+    {
+      "slug": "eps696-aphantasia",
+      "entity": "eps696/aphantasia",
+      "canonical_url": "https://diffusion.kymatalabs.com/p/eps696-aphantasia/",
+      "repository": "https://github.com/eps696/aphantasia",
+      "summary": "Publisher description of eps696/aphantasia: CLIP + FFT/DWT/RGB = text to image/video. The saved 2026-12-14 catalog classified it under Video Generation.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Video Generation work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-14T00:42:39.676667+00:00",
+      "reviewed_on": "2026-12-15",
+      "last_successful_source_commit": "43ec9cbe6abd7eb76e5797c16b7f1503481d4df4",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-15 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/eps696/aphantasia/blob/master/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "9092ad7a8ff5ef3d890d73d0a3d354a5e1535ad732c686e421df6a28bf074884",
+          "blob_sha": "02556bd98e4368bb60589cd77a27004fb18b3051"
+        }
+      ],
+      "evidence_sha256": "9092ad7a8ff5ef3d890d73d0a3d354a5e1535ad732c686e421df6a28bf074884"
+    },
+    {
+      "slug": "vectorspacelab-omnigen",
+      "entity": "VectorSpaceLab/OmniGen",
+      "canonical_url": "https://diffusion.kymatalabs.com/p/vectorspacelab-omnigen/",
+      "repository": "https://github.com/VectorSpaceLab/OmniGen",
+      "summary": "Publisher description of VectorSpaceLab/OmniGen: OmniGen: Unified Image Generation. https://arxiv.org/pdf/2409.11340. The saved 2026-12-14 catalog classified it under Editing & Control.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Editing & Control work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-14T00:42:39.676667+00:00",
+      "reviewed_on": "2026-12-15",
+      "last_successful_source_commit": "43ec9cbe6abd7eb76e5797c16b7f1503481d4df4",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-15 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/VectorSpaceLab/OmniGen/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "0255c4edcdb151c01709436fb702c33d2a2417982bc0b65433db70de68fad181",
+          "blob_sha": "bf23820c22bbf9efa547198f10374ce6c7261936"
+        }
+      ],
+      "evidence_sha256": "0255c4edcdb151c01709436fb702c33d2a2417982bc0b65433db70de68fad181"
     }
   ],
   "retirements": [],
