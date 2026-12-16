@@ -2,7 +2,7 @@
 
 > The Diffusion Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-15T06:25:58.212646+00:00
+Snapshot collected: 2026-12-16T04:13:40.550906+00:00
 Current catalog records: 256
 
 ## Sources and interpretation
@@ -54,14 +54,14 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [kevinraymond/florilegium](https://diffusion.kymatalabs.com/p/kevinraymond-florilegium/) — Image Models
 - [Osmantic/ODS](https://diffusion.kymatalabs.com/p/osmantic-ods/) — ComfyUI & Nodes
 - [mylxsw/aidea](https://diffusion.kymatalabs.com/p/mylxsw-aidea/) — Image Models
+- [Akegarasu/lora-scripts](https://diffusion.kymatalabs.com/p/akegarasu-lora-scripts/) — Training & Fine-tuning
 - [dramaclaw/dramaclaw](https://diffusion.kymatalabs.com/p/dramaclaw-dramaclaw/) — Video Generation
 - [MochiDiffusion/MochiDiffusion](https://diffusion.kymatalabs.com/p/mochidiffusion-mochidiffusion/) — Image Models
 - [swyxio/ai-notes](https://diffusion.kymatalabs.com/p/swyxio-ai-notes/) — Image Models
 - [darkzOGx/youtube-automation-agent](https://diffusion.kymatalabs.com/p/darkzogx-youtube-automation-agent/) — Video Generation
 - [pollinations/pollinations](https://diffusion.kymatalabs.com/p/pollinations-pollinations/) — Video Generation
 - [transformerlab/transformerlab-app](https://diffusion.kymatalabs.com/p/transformerlab-transformerlab-app/) — Training & Fine-tuning
-- [alexgreensh/anidoodle](https://diffusion.kymatalabs.com/p/alexgreensh-anidoodle/) — Image Models
-- [hao-ai-lab/FastVideo](https://diffusion.kymatalabs.com/p/hao-ai-lab-fastvideo/) — Diffusion Frameworks
+- [mcmonkeyprojects/SwarmUI](https://diffusion.kymatalabs.com/p/mcmonkeyprojects-swarmui/) — ComfyUI & Nodes
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope
