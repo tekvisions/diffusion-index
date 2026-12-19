@@ -914,6 +914,75 @@
         }
       ],
       "evidence_sha256": "0255c4edcdb151c01709436fb702c33d2a2417982bc0b65433db70de68fad181"
+    },
+    {
+      "slug": "cosmicman-cvpr2024-cosmicman",
+      "entity": "cosmicman-cvpr2024/CosmicMan",
+      "canonical_url": "https://diffusion.kymatalabs.com/p/cosmicman-cvpr2024-cosmicman/",
+      "repository": "https://github.com/cosmicman-cvpr2024/CosmicMan",
+      "summary": "Publisher description of cosmicman-cvpr2024/CosmicMan: CosmicMan: A Text-to-Image Foundation Model for Humans (CVPR 2024). The saved 2026-12-18 catalog classified it under Image Models.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Image Models work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-18T15:41:15.064708+00:00",
+      "reviewed_on": "2026-12-19",
+      "last_successful_source_commit": "842f560a79a5f309042fb36e4d1890dd12708835",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-19 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/cosmicman-cvpr2024/CosmicMan/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "01f512d99ee568e107a885c938a014b917f93591da0b6d183296dd741966cf4a",
+          "blob_sha": "f1ddc09e5357903ed076c7cbda33965c2c5a8b83"
+        }
+      ],
+      "evidence_sha256": "01f512d99ee568e107a885c938a014b917f93591da0b6d183296dd741966cf4a"
+    },
+    {
+      "slug": "knplabs-snappy",
+      "entity": "KnpLabs/snappy",
+      "canonical_url": "https://diffusion.kymatalabs.com/p/knplabs-snappy/",
+      "repository": "https://github.com/KnpLabs/snappy",
+      "summary": "Publisher description of KnpLabs/snappy: PHP library allowing thumbnail, snapshot or PDF generation from a url or a html page. Wrapper for wkhtmltopdf/wkhtmltoimage. The saved 2026-12-18 catalog classified it under Image Models.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Image Models work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-18T15:41:15.064708+00:00",
+      "reviewed_on": "2026-12-19",
+      "last_successful_source_commit": "842f560a79a5f309042fb36e4d1890dd12708835",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-19 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/KnpLabs/snappy/blob/master/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "3fad37f15d6c200dd641d4f039d1a4ce159e21a86f4d9edf05fec9055296617b",
+          "blob_sha": "73f551d20d4de648e9519b814ade7b67b96fa4cf"
+        }
+      ],
+      "evidence_sha256": "3fad37f15d6c200dd641d4f039d1a4ce159e21a86f4d9edf05fec9055296617b"
+    },
+    {
+      "slug": "lucidrains-phenaki-pytorch",
+      "entity": "lucidrains/phenaki-pytorch",
+      "canonical_url": "https://diffusion.kymatalabs.com/p/lucidrains-phenaki-pytorch/",
+      "repository": "https://github.com/lucidrains/phenaki-pytorch",
+      "summary": "Publisher description of lucidrains/phenaki-pytorch: Implementation of Phenaki Video, which uses Mask GIT to produce text guided videos of up to 2 minutes in length, in Pytorch. The saved 2026-12-18 catalog classified it under Video Generation.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Video Generation work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-18T15:41:15.064708+00:00",
+      "reviewed_on": "2026-12-19",
+      "last_successful_source_commit": "842f560a79a5f309042fb36e4d1890dd12708835",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-19 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/lucidrains/phenaki-pytorch/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "e2d0c0619564ac12e373bbd56ded1fd884ebc40b942073a5f5cb16a86db2c1a6",
+          "blob_sha": "07d44712417f6e923a41c6d1dca24f32af7ef7f3"
+        }
+      ],
+      "evidence_sha256": "e2d0c0619564ac12e373bbd56ded1fd884ebc40b942073a5f5cb16a86db2c1a6"
     }
   ],
   "retirements": [],
