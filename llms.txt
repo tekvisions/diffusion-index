@@ -2,7 +2,7 @@
 
 > The Diffusion Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-22T16:35:48.088674+00:00
+Snapshot collected: 2026-12-23T16:26:28.984318+00:00
 Current catalog records: 253
 
 ## Sources and interpretation
@@ -24,9 +24,9 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 
 - [Comfy-Org/ComfyUI](https://diffusion.kymatalabs.com/p/comfy-org-comfyui/) — ComfyUI & Nodes
 - [heygen-com/hyperframes](https://diffusion.kymatalabs.com/p/heygen-com-hyperframes/) — Video Generation
+- [unslothai/unsloth](https://diffusion.kymatalabs.com/p/unslothai-unsloth/) — Diffusion Frameworks
 - [JuneYaooo/rea-video](https://diffusion.kymatalabs.com/p/juneyaooo-rea-video/) — Video Generation
 - [OpenMontageInc/OpenMontage](https://diffusion.kymatalabs.com/p/openmontageinc-openmontage/) — Diffusion Frameworks
-- [unslothai/unsloth](https://diffusion.kymatalabs.com/p/unslothai-unsloth/) — Diffusion Frameworks
 - [PopostAI/popost](https://diffusion.kymatalabs.com/p/popostai-popost/) — Video Generation
 - [anhao/ai-pose-gallery-zh](https://diffusion.kymatalabs.com/p/anhao-ai-pose-gallery-zh/) — ComfyUI & Nodes
 - [Anil-matcha/Open-Generative-AI](https://diffusion.kymatalabs.com/p/anil-matcha-open-generative-ai/) — Diffusion Frameworks
@@ -34,17 +34,16 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [hypit-ai/hypit](https://diffusion.kymatalabs.com/p/hypit-ai-hypit/) — Video Generation
 - [invoke-ai/InvokeAI](https://diffusion.kymatalabs.com/p/invoke-ai-invokeai/) — WebUIs & Apps
 - [latent-spaces/brag](https://diffusion.kymatalabs.com/p/latent-spaces-brag/) — Video Generation
-- [alchaincyf/huashu-art-motion](https://diffusion.kymatalabs.com/p/alchaincyf-huashu-art-motion/) — Video Generation
+- [alchaincyf/huashu-art-motion](https://diffusion.kymatalabs.com/p/alchaincyf-huashu-art-motion/) — Image Models
 - [nexu-io/openmotion](https://diffusion.kymatalabs.com/p/nexu-io-openmotion/) — Video Generation
 - [krillinai/OpenCreator](https://diffusion.kymatalabs.com/p/krillinai-opencreator/) — Video Generation
-- [HKUDS/ViMax](https://diffusion.kymatalabs.com/p/hkuds-vimax/) — Video Generation
 - [vercel/satori](https://diffusion.kymatalabs.com/p/vercel-satori/) — Image Models
+- [HKUDS/ViMax](https://diffusion.kymatalabs.com/p/hkuds-vimax/) — Video Generation
 - [Acly/krita-ai-diffusion](https://diffusion.kymatalabs.com/p/acly-krita-ai-diffusion/) — Editing & Control
 - [easydiffusion/easydiffusion](https://diffusion.kymatalabs.com/p/easydiffusion-easydiffusion/) — WebUIs & Apps
 - [PurpleDoubleD/locally-uncensored](https://diffusion.kymatalabs.com/p/purpledoubled-locally-uncensored/) — Diffusion Frameworks
 - [NVlabs/Sana](https://diffusion.kymatalabs.com/p/nvlabs-sana/) — Diffusion Frameworks
 - [FlashML-org/FreeVideo](https://diffusion.kymatalabs.com/p/flashml-org-freevideo/) — Video Generation
-- [neuregex/freefield](https://diffusion.kymatalabs.com/p/neuregex-freefield/) — ComfyUI & Nodes
 - [vllm-project/vllm-omni](https://diffusion.kymatalabs.com/p/vllm-project-vllm-omni/) — Video Generation
 - [leejet/stable-diffusion.cpp](https://diffusion.kymatalabs.com/p/leejet-stable-diffusion-cpp/) — Diffusion Frameworks
 - [Osmantic/ODS](https://diffusion.kymatalabs.com/p/osmantic-ods/) — ComfyUI & Nodes
@@ -52,16 +51,17 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [ArcReel/ArcReel](https://diffusion.kymatalabs.com/p/arcreel-arcreel/) — Video Generation
 - [vladmandic/sdnext](https://diffusion.kymatalabs.com/p/vladmandic-sdnext/) — WebUIs & Apps
 - [civitai/civitai](https://diffusion.kymatalabs.com/p/civitai-civitai/) — Training & Fine-tuning
+- [neuregex/freefield](https://diffusion.kymatalabs.com/p/neuregex-freefield/) — ComfyUI & Nodes
+- [kevinraymond/florilegium](https://diffusion.kymatalabs.com/p/kevinraymond-florilegium/) — Image Models
 - [LykosAI/StabilityMatrix](https://diffusion.kymatalabs.com/p/lykosai-stabilitymatrix/) — ComfyUI & Nodes
-- [Forget-C/Jellyfish](https://diffusion.kymatalabs.com/p/forget-c-jellyfish/) — Video Generation
 - [mylxsw/aidea](https://diffusion.kymatalabs.com/p/mylxsw-aidea/) — Image Models
+- [Forget-C/Jellyfish](https://diffusion.kymatalabs.com/p/forget-c-jellyfish/) — Video Generation
 - [Akegarasu/lora-scripts](https://diffusion.kymatalabs.com/p/akegarasu-lora-scripts/) — Training & Fine-tuning
 - [dramaclaw/dramaclaw](https://diffusion.kymatalabs.com/p/dramaclaw-dramaclaw/) — Video Generation
 - [pollinations/pollinations](https://diffusion.kymatalabs.com/p/pollinations-pollinations/) — Video Generation
+- [nexu-io/html-video](https://diffusion.kymatalabs.com/p/nexu-io-html-video/) — Video Generation
+- [hao-ai-lab/FastVideo](https://diffusion.kymatalabs.com/p/hao-ai-lab-fastvideo/) — Diffusion Frameworks
 - [OpenMOSS/MOSS-Image](https://diffusion.kymatalabs.com/p/openmoss-moss-image/) — Training & Fine-tuning
-- [kevinraymond/florilegium](https://diffusion.kymatalabs.com/p/kevinraymond-florilegium/) — Image Models
-- [MochiDiffusion/MochiDiffusion](https://diffusion.kymatalabs.com/p/mochidiffusion-mochidiffusion/) — Image Models
-- [swyxio/ai-notes](https://diffusion.kymatalabs.com/p/swyxio-ai-notes/) — Image Models
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope
