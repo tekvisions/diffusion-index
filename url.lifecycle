@@ -1029,6 +1029,76 @@
         }
       ],
       "evidence_sha256": "4c69974e09a71e9cdb1f324aa4237f9a43b2128149774b0e1d464ce8f57c9266"
+    },
+    {
+      "slug": "foxhui-webai2api",
+      "entity": "foxhui/WebAI2API",
+      "canonical_url": "https://diffusion.kymatalabs.com/p/foxhui-webai2api/",
+      "repository": "https://github.com/foxhui/WebAI2API",
+      "summary": "The saved 2026-12-23 catalog classified foxhui/WebAI2API under Image Models; the publisher description is not in English, so see the README for scope.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Image Models work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-23T16:26:28.984318+00:00",
+      "reviewed_on": "2026-12-24",
+      "last_successful_source_commit": "79f66acc9c5d1f29db778331c407d29066dfdd50",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-24 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/foxhui/WebAI2API/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "4e82ad9aa1e802e462c60d1b388e380dbe96b2b971a8da73092d11ff1f92ec6a",
+          "blob_sha": "2606ad9d0a65269b66ebc7c912d532ba2ba3ed9a"
+        }
+      ],
+      "evidence_sha256": "4e82ad9aa1e802e462c60d1b388e380dbe96b2b971a8da73092d11ff1f92ec6a"
+    },
+    {
+      "slug": "fudan-generative-vision-champ",
+      "entity": "fudan-generative-vision/champ",
+      "canonical_url": "https://diffusion.kymatalabs.com/p/fudan-generative-vision-champ/",
+      "repository": "https://github.com/fudan-generative-vision/champ",
+      "summary": "Publisher description of fudan-generative-vision/champ: [ECCV 2024] Champ: Controllable and Consistent Human Image Animation with 3D Parametric Guidance. The saved 2026-12-23 catalog classified it under Video Generation.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Video Generation work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-23T16:26:28.984318+00:00",
+      "reviewed_on": "2026-12-24",
+      "last_successful_source_commit": "79f66acc9c5d1f29db778331c407d29066dfdd50",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-24 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/fudan-generative-vision/champ/blob/master/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "741e38029496bf138658a7265a49fc83224b23df255f49eba0f096c2b8f836c0",
+          "blob_sha": "167ae48db25e5444946e5612864d1adbac441751"
+        }
+      ],
+      "evidence_sha256": "741e38029496bf138658a7265a49fc83224b23df255f49eba0f096c2b8f836c0"
+    },
+    {
+      "slug": "mayuelala-followyourpose",
+      "entity": "mayuelala/FollowYourPose",
+      "canonical_url": "https://diffusion.kymatalabs.com/p/mayuelala-followyourpose/",
+      "previous_repository": "https://github.com/mayuelala/FollowYourPose",
+      "repository": "https://github.com/Tonyiyi/FollowYourPose",
+      "summary": "Publisher description of mayuelala/FollowYourPose: [AAAI 2024] Follow-Your-Pose: This repo is the official implementation of \"Follow-Your-Pose : Pose-Guided Text-to-Video Generation using Pose-Free Videos\". The saved 2026-12-23 catalog classified it under Video Generation.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Video Generation work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements. GitHub now resolves mayuelala/FollowYourPose to Tonyiyi/FollowYourPose. Confirm the current scope under that name.",
+      "last_catalog_snapshot": "2026-12-23T16:26:28.984318+00:00",
+      "reviewed_on": "2026-12-24",
+      "last_successful_source_commit": "79f66acc9c5d1f29db778331c407d29066dfdd50",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-24 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/Tonyiyi/FollowYourPose/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "e4d2491373d106d3e119178ca881958965b14fc91f08942b8533ffc26a136c81",
+          "blob_sha": "9d32192760e65cc61e3e29579c51a350a2bda727"
+        }
+      ],
+      "evidence_sha256": "e4d2491373d106d3e119178ca881958965b14fc91f08942b8533ffc26a136c81"
     }
   ],
   "retirements": [],
