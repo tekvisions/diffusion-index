@@ -2,8 +2,8 @@
 
 > The Diffusion Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-24T16:16:43.881667+00:00
-Current catalog records: 253
+Snapshot collected: 2026-12-25T16:24:16.712374+00:00
+Current catalog records: 251
 
 ## Sources and interpretation
 
@@ -35,8 +35,8 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [invoke-ai/InvokeAI](https://diffusion.kymatalabs.com/p/invoke-ai-invokeai/) — WebUIs & Apps
 - [sfumato-ai/tela](https://diffusion.kymatalabs.com/p/sfumato-ai-tela/) — ComfyUI & Nodes
 - [latent-spaces/brag](https://diffusion.kymatalabs.com/p/latent-spaces-brag/) — Video Generation
-- [alchaincyf/huashu-art-motion](https://diffusion.kymatalabs.com/p/alchaincyf-huashu-art-motion/) — Image Models
 - [nexu-io/openmotion](https://diffusion.kymatalabs.com/p/nexu-io-openmotion/) — Video Generation
+- [alchaincyf/huashu-art-motion](https://diffusion.kymatalabs.com/p/alchaincyf-huashu-art-motion/) — Image Models
 - [krillinai/OpenCreator](https://diffusion.kymatalabs.com/p/krillinai-opencreator/) — Video Generation
 - [HKUDS/ViMax](https://diffusion.kymatalabs.com/p/hkuds-vimax/) — Video Generation
 - [vercel/satori](https://diffusion.kymatalabs.com/p/vercel-satori/) — Image Models
@@ -54,9 +54,9 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [civitai/civitai](https://diffusion.kymatalabs.com/p/civitai-civitai/) — Training & Fine-tuning
 - [neuregex/freefield](https://diffusion.kymatalabs.com/p/neuregex-freefield/) — ComfyUI & Nodes
 - [kevinraymond/florilegium](https://diffusion.kymatalabs.com/p/kevinraymond-florilegium/) — Image Models
-- [LykosAI/StabilityMatrix](https://diffusion.kymatalabs.com/p/lykosai-stabilitymatrix/) — ComfyUI & Nodes
 - [TheLastBen/fast-stable-diffusion](https://diffusion.kymatalabs.com/p/thelastben-fast-stable-diffusion/) — ComfyUI & Nodes
 - [mylxsw/aidea](https://diffusion.kymatalabs.com/p/mylxsw-aidea/) — Image Models
+- [LykosAI/StabilityMatrix](https://diffusion.kymatalabs.com/p/lykosai-stabilitymatrix/) — ComfyUI & Nodes
 - [pollinations/pollinations](https://diffusion.kymatalabs.com/p/pollinations-pollinations/) — Video Generation
 - [dramaclaw/dramaclaw](https://diffusion.kymatalabs.com/p/dramaclaw-dramaclaw/) — Video Generation
 - [nexu-io/html-video](https://diffusion.kymatalabs.com/p/nexu-io-html-video/) — Video Generation

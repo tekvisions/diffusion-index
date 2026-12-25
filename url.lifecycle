@@ -1099,6 +1099,52 @@
         }
       ],
       "evidence_sha256": "e4d2491373d106d3e119178ca881958965b14fc91f08942b8533ffc26a136c81"
+    },
+    {
+      "slug": "video-db-director",
+      "entity": "video-db/Director",
+      "canonical_url": "https://diffusion.kymatalabs.com/p/video-db-director/",
+      "repository": "https://github.com/video-db/Director",
+      "summary": "Publisher description of video-db/Director: AI video agents framework for next-gen video interactions and workflows. The saved 2026-12-24 catalog classified it under Video Generation.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Video Generation work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-24T16:16:43.881667+00:00",
+      "reviewed_on": "2026-12-25",
+      "last_successful_source_commit": "b19002e96cd32fc2c6ea15dc67c1cc1d9de48821",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-25 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/video-db/Director/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "e5f75280414237251edb899374ab245a8ec9e9d6c76b773377cf71508ca1c31a",
+          "blob_sha": "a58473966ee77165e3ad8588e0437eca0888c168"
+        }
+      ],
+      "evidence_sha256": "e5f75280414237251edb899374ab245a8ec9e9d6c76b773377cf71508ca1c31a"
+    },
+    {
+      "slug": "wasasquatch-was-node-suite-comfyui",
+      "entity": "WASasquatch/was-node-suite-comfyui",
+      "canonical_url": "https://diffusion.kymatalabs.com/p/wasasquatch-was-node-suite-comfyui/",
+      "repository": "https://github.com/WASasquatch/was-node-suite-comfyui",
+      "summary": "Publisher description of WASasquatch/was-node-suite-comfyui: WAS-NS v3 Reborn; Tools for image processing, filters, masking, text, logic, numbers, latents, files, 3D scenes, and animation. The saved 2026-12-24 catalog classified it under ComfyUI & Nodes.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for ComfyUI & Nodes work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-24T16:16:43.881667+00:00",
+      "reviewed_on": "2026-12-25",
+      "last_successful_source_commit": "b19002e96cd32fc2c6ea15dc67c1cc1d9de48821",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-25 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/WASasquatch/was-node-suite-comfyui/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "237c0f7a33381a923ec41be8bed21164039e85033ac03620c29f379b00d28861",
+          "blob_sha": "603cdeeda6437e76592cd1b3f52409a0c5faadef"
+        }
+      ],
+      "evidence_sha256": "237c0f7a33381a923ec41be8bed21164039e85033ac03620c29f379b00d28861"
     }
   ],
   "retirements": [],
