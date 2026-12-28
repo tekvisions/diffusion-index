@@ -1168,6 +1168,29 @@
         }
       ],
       "evidence_sha256": "badfa2c5d9568b17b7019906f7569b18127d22efd40353538a5403e4cc0e9d15"
+    },
+    {
+      "slug": "opengvlab-draggan",
+      "entity": "OpenGVLab/DragGAN",
+      "canonical_url": "https://diffusion.kymatalabs.com/p/opengvlab-draggan/",
+      "repository": "https://github.com/OpenGVLab/DragGAN",
+      "summary": "The saved 2026-12-27 catalog classified OpenGVLab/DragGAN under Editing & Control; the publisher description is not in English, so see the README for scope.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Editing & Control work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-27T15:58:56.779749+00:00",
+      "reviewed_on": "2026-12-28",
+      "last_successful_source_commit": "d6edbb294758cff29ca459fea358c5860a4e049a",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-28 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/OpenGVLab/DragGAN/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "90c94d3f19fdfe60053a4e72c339aef8c9da3cc2952829bb9539d71d8c9f2fc9",
+          "blob_sha": "f72bc75acbd3a3715fd75c1ed612ec5302caa68f"
+        }
+      ],
+      "evidence_sha256": "90c94d3f19fdfe60053a4e72c339aef8c9da3cc2952829bb9539d71d8c9f2fc9"
     }
   ],
   "retirements": [],
