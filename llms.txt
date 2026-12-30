@@ -2,7 +2,7 @@
 
 > The Diffusion Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-29T17:03:03.635669+00:00
+Snapshot collected: 2026-12-30T16:54:48.672835+00:00
 Current catalog records: 250
 
 ## Sources and interpretation
@@ -57,11 +57,11 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [mylxsw/aidea](https://diffusion.kymatalabs.com/p/mylxsw-aidea/) — Image Models
 - [beautifulrem/forge-neo-remi](https://diffusion.kymatalabs.com/p/beautifulrem-forge-neo-remi/) — WebUIs & Apps
 - [neuregex/freefield](https://diffusion.kymatalabs.com/p/neuregex-freefield/) — ComfyUI & Nodes
-- [kevinraymond/florilegium](https://diffusion.kymatalabs.com/p/kevinraymond-florilegium/) — Image Models
 - [TheLastBen/fast-stable-diffusion](https://diffusion.kymatalabs.com/p/thelastben-fast-stable-diffusion/) — ComfyUI & Nodes
 - [Fanghua-Yu/SUPIR](https://diffusion.kymatalabs.com/p/fanghua-yu-supir/) — Diffusion Frameworks
 - [pollinations/pollinations](https://diffusion.kymatalabs.com/p/pollinations-pollinations/) — Video Generation
 - [dramaclaw/dramaclaw](https://diffusion.kymatalabs.com/p/dramaclaw-dramaclaw/) — Video Generation
+- [mcmonkeyprojects/SwarmUI](https://diffusion.kymatalabs.com/p/mcmonkeyprojects-swarmui/) — ComfyUI & Nodes
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope
