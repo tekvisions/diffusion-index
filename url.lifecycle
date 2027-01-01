@@ -1191,6 +1191,29 @@
         }
       ],
       "evidence_sha256": "90c94d3f19fdfe60053a4e72c339aef8c9da3cc2952829bb9539d71d8c9f2fc9"
+    },
+    {
+      "slug": "ybybzhang-controlvideo",
+      "entity": "YBYBZhang/ControlVideo",
+      "canonical_url": "https://diffusion.kymatalabs.com/p/ybybzhang-controlvideo/",
+      "repository": "https://github.com/YBYBZhang/ControlVideo",
+      "summary": "Publisher description of YBYBZhang/ControlVideo: [ICLR 2024] Official pytorch implementation of \"ControlVideo: Training-free Controllable Text-to-Video Generation\". The saved 2026-12-31 catalog classified it under Video Generation.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Video Generation work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-31T17:04:11.226771+00:00",
+      "reviewed_on": "2027-01-01",
+      "last_successful_source_commit": "0ca95c88a9d00dc08e6943327a7f460fc44493b5",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2027-01-01 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/YBYBZhang/ControlVideo/blob/master/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "3b9eda63a7b1767258066834be7d1208372f6c81790837e2b5a18a372222c3e3",
+          "blob_sha": "7c366c9cf01722123f18e6c39674472438838f41"
+        }
+      ],
+      "evidence_sha256": "3b9eda63a7b1767258066834be7d1208372f6c81790837e2b5a18a372222c3e3"
     }
   ],
   "retirements": [],

@@ -2,7 +2,7 @@
 
 > The Diffusion Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-31T17:04:11.226771+00:00
+Snapshot collected: 2027-01-01T17:14:27.848561+00:00
 Current catalog records: 251
 
 ## Sources and interpretation
@@ -36,32 +36,32 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [sfumato-ai/tela](https://diffusion.kymatalabs.com/p/sfumato-ai-tela/) — ComfyUI & Nodes
 - [nexu-io/openmotion](https://diffusion.kymatalabs.com/p/nexu-io-openmotion/) — Video Generation
 - [latent-spaces/brag](https://diffusion.kymatalabs.com/p/latent-spaces-brag/) — Video Generation
-- [alchaincyf/huashu-art-motion](https://diffusion.kymatalabs.com/p/alchaincyf-huashu-art-motion/) — Image Models
 - [krillinai/OpenCreator](https://diffusion.kymatalabs.com/p/krillinai-opencreator/) — Video Generation
-- [HKUDS/ViMax](https://diffusion.kymatalabs.com/p/hkuds-vimax/) — Video Generation
+- [alchaincyf/huashu-art-motion](https://diffusion.kymatalabs.com/p/alchaincyf-huashu-art-motion/) — Image Models
 - [vercel/satori](https://diffusion.kymatalabs.com/p/vercel-satori/) — Image Models
+- [HKUDS/ViMax](https://diffusion.kymatalabs.com/p/hkuds-vimax/) — Video Generation
 - [Lightricks/LTX-Video](https://diffusion.kymatalabs.com/p/lightricks-ltx-video/) — Video Generation
 - [Acly/krita-ai-diffusion](https://diffusion.kymatalabs.com/p/acly-krita-ai-diffusion/) — Editing & Control
 - [PurpleDoubleD/locally-uncensored](https://diffusion.kymatalabs.com/p/purpledoubled-locally-uncensored/) — Diffusion Frameworks
 - [NVlabs/Sana](https://diffusion.kymatalabs.com/p/nvlabs-sana/) — Diffusion Frameworks
 - [vllm-project/vllm-omni](https://diffusion.kymatalabs.com/p/vllm-project-vllm-omni/) — Video Generation
 - [FlashML-org/FreeVideo](https://diffusion.kymatalabs.com/p/flashml-org-freevideo/) — Video Generation
-- [easydiffusion/easydiffusion](https://diffusion.kymatalabs.com/p/easydiffusion-easydiffusion/) — WebUIs & Apps
 - [LykosAI/StabilityMatrix](https://diffusion.kymatalabs.com/p/lykosai-stabilitymatrix/) — ComfyUI & Nodes
 - [leejet/stable-diffusion.cpp](https://diffusion.kymatalabs.com/p/leejet-stable-diffusion-cpp/) — Diffusion Frameworks
 - [ArcReel/ArcReel](https://diffusion.kymatalabs.com/p/arcreel-arcreel/) — Video Generation
 - [Forget-C/Jellyfish](https://diffusion.kymatalabs.com/p/forget-c-jellyfish/) — Video Generation
 - [vladmandic/sdnext](https://diffusion.kymatalabs.com/p/vladmandic-sdnext/) — WebUIs & Apps
 - [civitai/civitai](https://diffusion.kymatalabs.com/p/civitai-civitai/) — Training & Fine-tuning
+- [easydiffusion/easydiffusion](https://diffusion.kymatalabs.com/p/easydiffusion-easydiffusion/) — WebUIs & Apps
 - [Osmantic/ODS](https://diffusion.kymatalabs.com/p/osmantic-ods/) — ComfyUI & Nodes
 - [mylxsw/aidea](https://diffusion.kymatalabs.com/p/mylxsw-aidea/) — Image Models
-- [beautifulrem/forge-neo-remi](https://diffusion.kymatalabs.com/p/beautifulrem-forge-neo-remi/) — WebUIs & Apps
+- [kevinraymond/florilegium](https://diffusion.kymatalabs.com/p/kevinraymond-florilegium/) — Image Models
 - [TheLastBen/fast-stable-diffusion](https://diffusion.kymatalabs.com/p/thelastben-fast-stable-diffusion/) — ComfyUI & Nodes
+- [beautifulrem/forge-neo-remi](https://diffusion.kymatalabs.com/p/beautifulrem-forge-neo-remi/) — WebUIs & Apps
 - [Fanghua-Yu/SUPIR](https://diffusion.kymatalabs.com/p/fanghua-yu-supir/) — Diffusion Frameworks
 - [pollinations/pollinations](https://diffusion.kymatalabs.com/p/pollinations-pollinations/) — Video Generation
 - [dramaclaw/dramaclaw](https://diffusion.kymatalabs.com/p/dramaclaw-dramaclaw/) — Video Generation
 - [mcmonkeyprojects/SwarmUI](https://diffusion.kymatalabs.com/p/mcmonkeyprojects-swarmui/) — ComfyUI & Nodes
-- [neuregex/freefield](https://diffusion.kymatalabs.com/p/neuregex-freefield/) — ComfyUI & Nodes
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope
